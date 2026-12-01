@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270mm" height="175mm" viewBox="0 0 270 175">
+
+  <style>
+    .plate-outline { fill: none; stroke: #000000; stroke-width: 0.45; }
+    .cut-slot      { fill: none; stroke: #d62828; stroke-width: 0.35; }
+    .divider-zone  { fill: #cceeff; fill-opacity: 0.65; stroke: #0077b6; stroke-width: 0.25; stroke-dasharray: 1.5,1; }
+    .rp2040-box    { fill: none; stroke: #555555; stroke-width: 0.3; stroke-dasharray: 2,1.5; }
+    .drill-hole    { fill: none; stroke: #1b8a5a; stroke-width: 0.3; }
+    .crosshair     { stroke: #1b8a5a; stroke-width: 0.2; }
+    .key-label     { font-family: Arial, sans-serif; font-size: 4.5px; font-weight: bold; fill: #333333; text-anchor: middle; dominant-baseline: central; }
+    .note-text     { font-family: Arial, sans-serif; font-size: 3.2px; fill: #444444; }
+    .ruler-line    { stroke: #000000; stroke-width: 0.35; }
+  </style>
+
+  
+  <text x="15" y="7" class="note-text" font-weight="bold">
+    25-KEY PVC TOP PLATE (240x135mm) FOR 30x20cm BAMBOO BASE — 1:1 SCALE (MX 14x14mm / 19mm PITCH)
+  </text>
+
+  
+  <g transform="translate(15, 12)">
+
+    
+    <rect class="plate-outline" x="0" y="0" width="240" height="135" rx="3" ry="3" />
+
+    
+    <rect class="rp2040-box" x="186.5" y="7" width="53.5" height="23" />
+    <text x="213" y="11.5" class="note-text" text-anchor="middle">RP2040 Black 16MB — USB-C ►</text>
+
+    
+    
+    <rect class="cut-slot" x="193" y="15.5" width="36" height="6" />
+    <text x="211" y="19.5" class="note-text" text-anchor="middle">WIRE SLOT</text>
+
+    
+    <rect class="cut-slot" x="27.5" y="42" width="185" height="14" />
+    
+    <rect class="cut-slot" x="27.5" y="61" width="185" height="14" />
+    
+    <rect class="cut-slot" x="65.5" y="83" width="90" height="14" />
+
+    
+    
+    <rect class="divider-zone" x="41.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="60.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="79.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="98.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="117.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="136.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="155.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="174.5" y="42" width="5" height="14" />
+    <rect class="divider-zone" x="193.5" y="42" width="5" height="14" />
+
+    
+    <rect class="divider-zone" x="41.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="60.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="79.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="98.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="117.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="136.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="155.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="174.5" y="61" width="5" height="14" />
+    <rect class="divider-zone" x="193.5" y="61" width="5" height="14" />
+
+    
+    <rect class="divider-zone" x="79.5" y="83" width="5" height="14" />
+    <rect class="divider-zone" x="98.5" y="83" width="5" height="14" />
+    <rect class="divider-zone" x="117.5" y="83" width="5" height="14" />
+    <rect class="divider-zone" x="136.5" y="83" width="5" height="14" />
+
+    
+    
+    <text class="key-label" x="34.5" y="49">S</text>
+    <text class="key-label" x="53.5" y="49">T</text>
+    <text class="key-label" x="72.5" y="49">P</text>
+    <text class="key-label" x="91.5" y="49">H</text>
+    <text class="key-label" x="110.5" y="49">*</text>
+    <text class="key-label" x="129.5" y="49">F</text>
+    <text class="key-label" x="148.5" y="49">P</text>
+    <text class="key-label" x="167.5" y="49">L</text>
+    <text class="key-label" x="186.5" y="49">T</text>
+    <text class="key-label" x="205.5" y="49">D</text>
+
+    
+    <text class="key-label" x="34.5" y="68">S</text>
+    <text class="key-label" x="53.5" y="68">K</text>
+    <text class="key-label" x="72.5" y="68">W</text>
+    <text class="key-label" x="91.5" y="68">R</text>
+    <text class="key-label" x="110.5" y="68">*</text>
+    <text class="key-label" x="129.5" y="68">R</text>
+    <text class="key-label" x="148.5" y="68">B</text>
+    <text class="key-label" x="167.5" y="68">G</text>
+    <text class="key-label" x="186.5" y="68">S</text>
+    <text class="key-label" x="205.5" y="68">Z</text>
+
+    
+    <text class="key-label" x="72.5" y="90">A</text>
+    <text class="key-label" x="91.5" y="90">O</text>
+    <text class="key-label" x="110.5" y="90">#</text>
+    <text class="key-label" x="129.5" y="90">E</text>
+    <text class="key-label" x="148.5" y="90">U</text>
+
+    
+    <g id="m3-holes">
+      
+      <circle class="drill-hole" cx="10" cy="12" r="1.6" /><line class="crosshair" x1="7.5" y1="12" x2="12.5" y2="12" /><line class="crosshair" x1="10" y1="9.5" x2="10" y2="14.5" />
+      <circle class="drill-hole" cx="110.5" cy="18" r="1.6" /><line class="crosshair" x1="108" y1="18" x2="113" y2="18" /><line class="crosshair" x1="110.5" y1="15.5" x2="110.5" y2="20.5" />
+      <circle class="drill-hole" cx="174" cy="18" r="1.6" /><line class="crosshair" x1="171.5" y1="18" x2="176.5" y2="18" /><line class="crosshair" x1="174" y1="15.5" x2="174" y2="20.5" />
+      
+      <circle class="drill-hole" cx="45" cy="90" r="1.6" /><line class="crosshair" x1="42.5" y1="90" x2="47.5" y2="90" /><line class="crosshair" x1="45" y1="87.5" x2="45" y2="92.5" />
+      <circle class="drill-hole" cx="176" cy="90" r="1.6" /><line class="crosshair" x1="173.5" y1="90" x2="178.5" y2="90" /><line class="crosshair" x1="176" y1="87.5" x2="176" y2="92.5" />
+      
+      <circle class="drill-hole" cx="10" cy="123" r="1.6" /><line class="crosshair" x1="7.5" y1="123" x2="12.5" y2="123" /><line class="crosshair" x1="10" y1="120.5" x2="10" y2="125.5" />
+      <circle class="drill-hole" cx="110.5" cy="123" r="1.6" /><line class="crosshair" x1="108" y1="123" x2="113" y2="123" /><line class="crosshair" x1="110.5" y1="120.5" x2="110.5" y2="125.5" />
+      <circle class="drill-hole" cx="230" cy="123" r="1.6" /><line class="crosshair" x1="227.5" y1="123" x2="232.5" y2="123" /><line class="crosshair" x1="230" y1="120.5" x2="230" y2="125.5" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(15, 158)">
+    <line class="ruler-line" x1="0" y1="0" x2="100" y2="0" />
+    <line class="ruler-line" x1="0" y1="-3" x2="0" y2="3" />
+    <line class="ruler-line" x1="10" y1="-2" x2="10" y2="2" />
+    <line class="ruler-line" x1="20" y1="-2" x2="20" y2="2" />
+    <line class="ruler-line" x1="30" y1="-2" x2="30" y2="2" />
+    <line class="ruler-line" x1="40" y1="-2" x2="40" y2="2" />
+    <line class="ruler-line" x1="50" y1="-3" x2="50" y2="3" />
+    <line class="ruler-line" x1="60" y1="-2" x2="60" y2="2" />
+    <line class="ruler-line" x1="70" y1="-2" x2="70" y2="2" />
+    <line class="ruler-line" x1="80" y1="-2" x2="80" y2="2" />
+    <line class="ruler-line" x1="90" y1="-2" x2="90" y2="2" />
+    <line class="ruler-line" x1="100" y1="-3" x2="100" y2="3" />
+    <text x="0" y="7" class="note-text">0 mm</text>
+    <text x="46" y="7" class="note-text">50 mm</text>
+    <text x="93" y="7" class="note-text">100 mm</text>
+    <text x="108" y="1" class="note-text" font-weight="bold">◄ CHECK WITH RULER BEFORE CUTTING (PRINT AT 100%)</text>
+  </g>
+</svg>

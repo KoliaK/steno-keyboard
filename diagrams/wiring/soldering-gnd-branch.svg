@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .panel { fill: #f5f7fa; stroke: #cbd2d9; stroke-width: 1.5; }
+    .t { font-size: 22px; font-weight: 700; fill: #1f2933; }
+    .l { font-size: 14px; fill: #323f4b; }
+    .s { font-size: 13px; fill: #52606d; }
+    .ok { font-size: 15px; font-weight: 700; fill: #1b7f3b; }
+    .body { fill: #e4e9ee; stroke: #9aa5b1; stroke-width: 2; }
+    .ins { stroke: #2a2a2a; stroke-width: 7; stroke-linecap: butt; fill: none; }
+    .cu { stroke: #d9893b; stroke-width: 7; stroke-linecap: butt; fill: none; }
+    .sol { fill: #dfe3e8; stroke: #7b8794; stroke-width: 1.5; }
+    .leg { fill: #c9a227; stroke: #7a6310; stroke-width: 2; }
+    .wrap { stroke: #a95f1a; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect width="1000" height="610" fill="#ffffff"/>
+  <text x="30" y="34" class="t" style="font-size:26px">Three GND wires at the # switch: two ways</text>
+  <text x="30" y="56" class="s">Seen from below (plate turned over), schematic, not to scale. The bottom * is above #, E is to its left, O to its right.</text>
+
+  <!-- ============ A: three wires on the leg ============ -->
+  <g transform="translate(30,75)">
+    <rect class="panel" width="470" height="440" rx="10"/>
+    <text x="16" y="30" class="t">A. Three wires on the # leg</text>
+    <rect class="body" x="170" y="225" width="130" height="130" rx="10"/>
+    <text x="235" y="375" class="s" text-anchor="middle"># switch, bottom view</text>
+    <!-- north wire (from bottom *) -->
+    <path class="ins" d="M235 70 L235 250"/><path class="cu" d="M235 250 L235 300"/>
+    <!-- west wire (to E) -->
+    <path class="ins" d="M30 300 L200 300"/><path class="cu" d="M200 300 L235 300"/>
+    <!-- east wire (to O) -->
+    <path class="ins" d="M440 300 L270 300"/><path class="cu" d="M270 300 L235 300"/>
+    <circle class="leg" cx="235" cy="300" r="10"/>
+    <ellipse class="sol" cx="235" cy="300" rx="19" ry="17" opacity="0.92"/>
+    <text x="250" y="62" class="l">from the bottom *</text>
+    <text x="30" y="285" class="l">to E</text>
+    <text x="408" y="285" class="l">to O</text>
+    <text x="235" y="412" class="l" text-anchor="middle">1 solder blob holds all three wires</text>
+    <text x="235" y="430" class="s" text-anchor="middle">Tin everything first, heat once, never touch it while it cools</text>
+  </g>
+
+  <!-- ============ B: T-joint on the star wire ============ -->
+  <g transform="translate(510,75)">
+    <rect class="panel" width="460" height="440" rx="10"/>
+    <text x="16" y="30" class="t">B. Branch joined to the star wire</text>
+    <rect class="body" x="170" y="225" width="130" height="130" rx="10"/>
+    <text x="235" y="375" class="s" text-anchor="middle">same # switch</text>
+    <!-- north wire with a bare patch at y=160 -->
+    <path class="ins" d="M235 70 L235 145"/>
+    <path class="cu" d="M235 145 L235 175"/>
+    <path class="ins" d="M235 175 L235 250"/><path class="cu" d="M235 250 L235 300"/>
+    <!-- E wire coming in from the left to the patch -->
+    <path class="ins" d="M30 160 L195 160"/><path class="cu" d="M195 160 L235 160"/>
+    <g class="wrap"><path d="M224 146 L246 156"/><path d="M224 154 L246 164"/><path d="M224 162 L246 172"/></g>
+    <ellipse class="sol" cx="235" cy="160" rx="15" ry="22" opacity="0.88"/>
+    <rect x="205" y="132" width="60" height="56" rx="8" fill="none" stroke="#c62828" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <text x="278" y="128" class="l" style="fill:#c62828">cover this patch with</text>
+    <text x="278" y="146" class="l" style="fill:#c62828">hot glue or tape</text>
+    <!-- east wire (to O) on the leg -->
+    <path class="ins" d="M430 300 L270 300"/><path class="cu" d="M270 300 L235 300"/>
+    <circle class="leg" cx="235" cy="300" r="10"/>
+    <ellipse class="sol" cx="235" cy="300" rx="17" ry="15" opacity="0.92"/>
+    <text x="250" y="62" class="l">from the bottom *</text>
+    <text x="30" y="145" class="l">to E</text>
+    <text x="398" y="285" class="l">to O</text>
+    <text x="235" y="412" class="l" text-anchor="middle">Only two wires on the leg</text>
+    <text x="235" y="430" class="s" text-anchor="middle">Strip a 5 mm patch in the middle of the wire, wrap the E end round it, solder</text>
+  </g>
+
+  <!-- legend -->
+  <g transform="translate(30,540)">
+    <rect x="0" y="0" width="22" height="7" fill="#2a2a2a"/><text x="30" y="8" class="s">insulation</text>
+    <rect x="130" y="0" width="22" height="7" fill="#d9893b"/><text x="160" y="8" class="s">bare copper</text>
+    <ellipse cx="275" cy="4" rx="11" ry="8" class="sol"/><text x="295" y="8" class="s">solder</text>
+    <rect x="370" y="-4" width="26" height="16" rx="4" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="4 3"/><text x="404" y="8" class="s">needs insulating</text>
+  </g>
+  <text x="30" y="580" class="s">Both give the same electrical result: bottom *, E and O all share GND. Use A if the leg is not crowded; use B if three wires will not fit.</text>
+</svg>

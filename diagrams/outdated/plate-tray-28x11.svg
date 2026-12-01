@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>plate-tray-28x11</title>
+
+  <style>
+    .plate-outline { fill: none; stroke: #000000; stroke-width: 0.45; }
+    .cut-slot      { fill: none; stroke: #d62828; stroke-width: 0.35; }
+    .divider-zone  { fill: #cceeff; fill-opacity: 0.65; stroke: #0077b6; stroke-width: 0.25; stroke-dasharray: 1.5,1; }
+    .rp2040-box    { fill: none; stroke: #555555; stroke-width: 0.3; stroke-dasharray: 2,1.5; }
+    .pad-zone      { fill: #ffd9a8; fill-opacity: 0.8; stroke: #e07b00; stroke-width: 0.25; stroke-dasharray: 1,0.8; }
+    .tray-outline  { fill: none; stroke: #999999; stroke-width: 0.3; stroke-dasharray: 4,2; }
+    .drill-hole    { fill: none; stroke: #1b8a5a; stroke-width: 0.3; }
+    .crosshair     { stroke: #1b8a5a; stroke-width: 0.2; }
+    .key-label     { font-family: Arial, sans-serif; font-size: 4.5px; font-weight: bold; fill: #333333; text-anchor: middle; dominant-baseline: central; }
+    .note-text     { font-family: Arial, sans-serif; font-size: 3.2px; fill: #444444; }
+    .small-text    { font-family: Arial, sans-serif; font-size: 2.6px; fill: #666666; }
+    .ruler-line    { stroke: #000000; stroke-width: 0.35; }
+  </style>
+
+<text x="10" y="8" class="note-text" font-weight="bold">plate-tray-28x11</text>
+<rect class="tray-outline" x="8.5" y="25" width="280" height="110" rx="6" ry="6"/>
+<text x="11.5" y="23" class="small-text">Tray 28 x 11 cm outer 280 x 110 mm (reference only; inner floor size not in the listing)</text>
+<g transform="translate(46, 40)">
+<rect class="plate-outline" x="0" y="0" width="205" height="80" rx="3" ry="3"/>
+<rect class="rp2040-box" x="151.5" y="47" width="53.5" height="23" />
+<text x="178.25" y="45.5" class="small-text" text-anchor="middle">RP2040 16MB, USB-C to the right</text>
+<rect class="cut-slot" x="158" y="55.5" width="36" height="6" />
+<text x="176" y="59.4" class="small-text" text-anchor="middle">WIRE SLOT 36x6</text>
+<rect class="pad-zone" x="152" y="52.5" width="5" height="12" />
+<rect class="pad-zone" x="195.5" y="52.5" width="9" height="12" />
+<rect class="cut-slot" x="10" y="10" width="185" height="14" />
+<rect class="cut-slot" x="10" y="29" width="185" height="14" />
+<rect class="cut-slot" x="48" y="51" width="90" height="14" />
+<rect class="divider-zone" x="24" y="10" width="5" height="14" />
+<rect class="divider-zone" x="24" y="29" width="5" height="14" />
+<rect class="divider-zone" x="43" y="10" width="5" height="14" />
+<rect class="divider-zone" x="43" y="29" width="5" height="14" />
+<rect class="divider-zone" x="62" y="10" width="5" height="14" />
+<rect class="divider-zone" x="62" y="29" width="5" height="14" />
+<rect class="divider-zone" x="81" y="10" width="5" height="14" />
+<rect class="divider-zone" x="81" y="29" width="5" height="14" />
+<rect class="divider-zone" x="100" y="10" width="5" height="14" />
+<rect class="divider-zone" x="100" y="29" width="5" height="14" />
+<rect class="divider-zone" x="119" y="10" width="5" height="14" />
+<rect class="divider-zone" x="119" y="29" width="5" height="14" />
+<rect class="divider-zone" x="138" y="10" width="5" height="14" />
+<rect class="divider-zone" x="138" y="29" width="5" height="14" />
+<rect class="divider-zone" x="157" y="10" width="5" height="14" />
+<rect class="divider-zone" x="157" y="29" width="5" height="14" />
+<rect class="divider-zone" x="176" y="10" width="5" height="14" />
+<rect class="divider-zone" x="176" y="29" width="5" height="14" />
+<rect class="divider-zone" x="62" y="51" width="5" height="14" />
+<rect class="divider-zone" x="81" y="51" width="5" height="14" />
+<rect class="divider-zone" x="100" y="51" width="5" height="14" />
+<rect class="divider-zone" x="119" y="51" width="5" height="14" />
+<text class="key-label" x="17" y="17">S</text>
+<text class="key-label" x="36" y="17">T</text>
+<text class="key-label" x="55" y="17">P</text>
+<text class="key-label" x="74" y="17">H</text>
+<text class="key-label" x="93" y="17">*</text>
+<text class="key-label" x="112" y="17">F</text>
+<text class="key-label" x="131" y="17">P</text>
+<text class="key-label" x="150" y="17">L</text>
+<text class="key-label" x="169" y="17">T</text>
+<text class="key-label" x="188" y="17">D</text>
+<text class="key-label" x="17" y="36">S</text>
+<text class="key-label" x="36" y="36">K</text>
+<text class="key-label" x="55" y="36">W</text>
+<text class="key-label" x="74" y="36">R</text>
+<text class="key-label" x="93" y="36">*</text>
+<text class="key-label" x="112" y="36">R</text>
+<text class="key-label" x="131" y="36">B</text>
+<text class="key-label" x="150" y="36">G</text>
+<text class="key-label" x="169" y="36">S</text>
+<text class="key-label" x="188" y="36">Z</text>
+<text class="key-label" x="55" y="58">A</text>
+<text class="key-label" x="74" y="58">O</text>
+<text class="key-label" x="93" y="58">#</text>
+<text class="key-label" x="112" y="58">E</text>
+<text class="key-label" x="131" y="58">U</text>
+<circle class="drill-hole" cx="6" cy="5" r="1.6"/><line class="crosshair" x1="3.5" y1="5" x2="8.5" y2="5"/><line class="crosshair" x1="6" y1="2.5" x2="6" y2="7.5"/>
+<circle class="drill-hole" cx="102.5" cy="5" r="1.6"/><line class="crosshair" x1="100" y1="5" x2="105" y2="5"/><line class="crosshair" x1="102.5" y1="2.5" x2="102.5" y2="7.5"/>
+<circle class="drill-hole" cx="199" cy="5" r="1.6"/><line class="crosshair" x1="196.5" y1="5" x2="201.5" y2="5"/><line class="crosshair" x1="199" y1="2.5" x2="199" y2="7.5"/>
+<circle class="drill-hole" cx="5" cy="26.5" r="1.6"/><line class="crosshair" x1="2.5" y1="26.5" x2="7.5" y2="26.5"/><line class="crosshair" x1="5" y1="24" x2="5" y2="29"/>
+<circle class="drill-hole" cx="200" cy="26.5" r="1.6"/><line class="crosshair" x1="197.5" y1="26.5" x2="202.5" y2="26.5"/><line class="crosshair" x1="200" y1="24" x2="200" y2="29"/>
+<circle class="drill-hole" cx="6" cy="74" r="1.6"/><line class="crosshair" x1="3.5" y1="74" x2="8.5" y2="74"/><line class="crosshair" x1="6" y1="71.5" x2="6" y2="76.5"/>
+<circle class="drill-hole" cx="102.5" cy="74" r="1.6"/><line class="crosshair" x1="100" y1="74" x2="105" y2="74"/><line class="crosshair" x1="102.5" y1="71.5" x2="102.5" y2="76.5"/>
+<circle class="drill-hole" cx="199" cy="75" r="1.6"/><line class="crosshair" x1="196.5" y1="75" x2="201.5" y2="75"/><line class="crosshair" x1="199" y1="72.5" x2="199" y2="77.5"/>
+<text x="102.5" y="85" class="small-text" text-anchor="middle">plate 205 x 80 mm, 2 mm expanded PVC</text>
+</g>
+<text x="10" y="143" class="note-text" font-weight="bold">Plate for the 28 x 11 cm tray: 205 x 80 mm, RP2040 beside the thumb row.</text>
+<text x="10" y="148" class="note-text">Cut: plate outline, 3 slots (red), 22 tabs 5 x 14 mm (blue), 8 holes dia 3.2 (green), wire slot 36 x 6.</text>
+<text x="10" y="153" class="note-text">Same key geometry as the 240 x 135 template: 19 mm pitch, 14 mm bays, thumb row 22 mm below row 2.</text>
+<text x="10" y="158" class="note-text">Hole centres sit 5-6 mm from the plate edge, at least 3 mm from any slot. Standoffs: 10 mm M3, screws M3x6.</text>
+<text x="10" y="163" class="note-text">Orange = foam pad zones under the RP2040 (about 5 x 12 mm left, 9 x 12 mm right), clear of the wire slot. Stack two pads if wires bind.</text>
+<g transform="translate(15, 198)">
+<line class="ruler-line" x1="0" y1="0" x2="100" y2="0"/>
+<line class="ruler-line" x1="0" y1="-3" x2="0" y2="3"/>
+<line class="ruler-line" x1="10" y1="-2" x2="10" y2="2"/>
+<line class="ruler-line" x1="20" y1="-2" x2="20" y2="2"/>
+<line class="ruler-line" x1="30" y1="-2" x2="30" y2="2"/>
+<line class="ruler-line" x1="40" y1="-2" x2="40" y2="2"/>
+<line class="ruler-line" x1="50" y1="-3" x2="50" y2="3"/>
+<line class="ruler-line" x1="60" y1="-2" x2="60" y2="2"/>
+<line class="ruler-line" x1="70" y1="-2" x2="70" y2="2"/>
+<line class="ruler-line" x1="80" y1="-2" x2="80" y2="2"/>
+<line class="ruler-line" x1="90" y1="-2" x2="90" y2="2"/>
+<line class="ruler-line" x1="100" y1="-3" x2="100" y2="3"/>
+<text x="0" y="7" class="note-text">0 mm</text>
+<text x="46" y="7" class="note-text">50 mm</text>
+<text x="93" y="7" class="note-text">100 mm</text>
+<text x="108" y="1" class="note-text" font-weight="bold">&#9668; CHECK WITH RULER BEFORE CUTTING (PRINT AT 100%)</text>
+</g>
+</svg>

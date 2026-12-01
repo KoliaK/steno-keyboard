@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920">
+  <title>Heat-shrink at the RP2040 end</title>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1f2933; }
+    .title { font-size: 26px; font-weight: 700; }
+    .sub   { font-size: 15px; fill: #52606d; }
+    .sec   { font-size: 18px; font-weight: 700; }
+    .ptitle{ font-size: 16px; font-weight: 700; }
+    .lbl   { font-size: 13px; }
+    .cap   { font-size: 13px; fill: #52606d; }
+    .body  { font-size: 14px; }
+    .num   { font-size: 13px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+    .tube  { fill: #1f9aa8; fill-opacity: 0.55; stroke: #0e6e79; stroke-width: 1.5; }
+    .panel { fill: #f4f6f8; stroke: #cbd2d9; stroke-width: 1; }
+    .lead  { stroke: #52606d; stroke-width: 1; fill: none; }
+    .heat  { stroke: #e4572e; stroke-width: 2; fill: none; stroke-linecap: round; }
+  </style>
+
+  <rect width="1200" height="920" fill="#ffffff"/>
+
+  <text x="30" y="46" class="title">Heat-shrink at the RP2040 end</text>
+  <text x="30" y="74" class="sub">This is wire-to-pad, not wire-to-wire: the tube joins nothing. It only insulates the bare copper under the board.</text>
+
+  <!-- ===================== Section A: four steps ===================== -->
+  <text x="30" y="118" class="sec">For each signal wire, in this order</text>
+
+  <!-- Panel 1 -->
+  <rect x="30" y="135" width="276" height="235" rx="10" class="panel"/>
+  <text x="44" y="163" class="ptitle">1  Slide the tube on</text>
+  <rect x="44" y="240" width="222" height="10" rx="5" fill="#2b2f33"/>
+  <circle cx="266" cy="245" r="3" fill="#d98b3a"/>
+  <rect x="130" y="234" width="56" height="22" rx="4" class="tube"/>
+  <text x="158" y="216" class="lbl" text-anchor="middle">heat-shrink piece, ~10 mm</text>
+  <line x1="158" y1="221" x2="158" y2="232" class="lead"/>
+  <text x="44" y="276" class="lbl">to the switch</text>
+  <text x="44" y="292" class="lbl">(already soldered)</text>
+  <text x="266" y="276" class="lbl" text-anchor="end">free end</text>
+  <text x="44" y="334" class="cap">Thread a ~10 mm piece of tubing</text>
+  <text x="44" y="352" class="cap">onto the free end first.</text>
+
+  <!-- Panel 2 -->
+  <rect x="318" y="135" width="276" height="235" rx="10" class="panel"/>
+  <text x="332" y="163" class="ptitle">2  Strip 3 mm, twist, tin</text>
+  <rect x="332" y="240" width="170" height="10" rx="5" fill="#2b2f33"/>
+  <rect x="497" y="243" width="44" height="4" fill="#d98b3a"/>
+  <rect x="500" y="244" width="38" height="2" fill="#dfe4e9"/>
+  <line x1="497" y1="264" x2="541" y2="264" class="lead"/>
+  <line x1="497" y1="259" x2="497" y2="269" class="lead"/>
+  <line x1="541" y1="259" x2="541" y2="269" class="lead"/>
+  <text x="519" y="284" class="lbl" text-anchor="middle">3 mm bare</text>
+  <rect x="372" y="234" width="56" height="22" rx="4" class="tube"/>
+  <text x="400" y="216" class="lbl" text-anchor="middle">tube parked back</text>
+  <line x1="400" y1="221" x2="400" y2="232" class="lead"/>
+  <text x="332" y="276" class="lbl">from the switch</text>
+  <text x="332" y="334" class="cap">Strip 3 mm only. Twist the strands</text>
+  <text x="332" y="352" class="cap">and tin them with a little solder.</text>
+
+  <!-- Panel 3 -->
+  <rect x="606" y="135" width="276" height="235" rx="10" class="panel"/>
+  <text x="620" y="163" class="ptitle">3  Solder through the pad</text>
+  <rect x="640" y="215" width="95" height="14" fill="#2f8f5b" stroke="#1b5e3a"/>
+  <rect x="745" y="215" width="105" height="14" fill="#2f8f5b" stroke="#1b5e3a"/>
+  <rect x="735" y="244" width="10" height="70" fill="#2b2f33"/>
+  <rect x="738" y="192" width="4" height="52" fill="#d98b3a"/>
+  <polygon points="722,215 758,215 746,198 734,198" fill="#aeb8c2" stroke="#7b8794"/>
+  <rect x="730" y="270" width="20" height="40" rx="4" class="tube"/>
+  <text x="640" y="248" class="lbl">RP2040 board</text>
+  <text x="770" y="204" class="lbl">joint on top</text>
+  <line x1="760" y1="204" x2="768" y2="204" class="lead"/>
+  <text x="616" y="290" class="lbl">wire comes up</text>
+  <text x="616" y="306" class="lbl">from the slot</text>
+  <text x="762" y="294" class="lbl">tube waits here</text>
+  <line x1="751" y1="290" x2="760" y2="290" class="lead"/>
+  <text x="620" y="334" class="cap">Push the tinned end up through</text>
+  <text x="620" y="352" class="cap">the pad hole and solder on top.</text>
+
+  <!-- Panel 4 -->
+  <rect x="894" y="135" width="276" height="235" rx="10" class="panel"/>
+  <text x="908" y="163" class="ptitle">4  Slide the tube up, shrink</text>
+  <rect x="928" y="215" width="95" height="14" fill="#2f8f5b" stroke="#1b5e3a"/>
+  <rect x="1033" y="215" width="105" height="14" fill="#2f8f5b" stroke="#1b5e3a"/>
+  <rect x="1023" y="244" width="10" height="70" fill="#2b2f33"/>
+  <rect x="1026" y="192" width="4" height="52" fill="#d98b3a"/>
+  <polygon points="1010,215 1046,215 1034,198 1022,198" fill="#aeb8c2" stroke="#7b8794"/>
+  <rect x="1018" y="229" width="20" height="60" rx="4" class="tube"/>
+  <text x="928" y="248" class="lbl">RP2040 board</text>
+  <text x="1010" y="270" class="lbl" text-anchor="end">tube touches</text>
+  <text x="1010" y="286" class="lbl" text-anchor="end">board underside</text>
+  <path d="M1048 244 q6 -6 12 0 t12 0" class="heat"/>
+  <path d="M1048 260 q6 -6 12 0 t12 0" class="heat"/>
+  <path d="M1048 276 q6 -6 12 0 t12 0" class="heat"/>
+  <text x="1084" y="256" class="lbl">heat 2–3 s,</text>
+  <text x="1084" y="272" class="lbl">few cm away</text>
+  <text x="908" y="334" class="cap">Slide the tube up to the board,</text>
+  <text x="908" y="352" class="cap">then shrink it. Done.</text>
+
+  <!-- ===================== Section B: finished cross-section ===================== -->
+  <text x="30" y="402" class="sec">Finished: cross-section across the board (not to scale)</text>
+  <rect x="30" y="414" width="1140" height="276" rx="10" class="panel"/>
+
+  <!-- plate with slot -->
+  <rect x="120" y="540" width="218" height="28" fill="#dfe5ea" stroke="#9aa5b1"/>
+  <rect x="422" y="540" width="218" height="28" fill="#dfe5ea" stroke="#9aa5b1"/>
+  <text x="130" y="592" class="lbl">2 mm PVC plate</text>
+
+  <!-- board -->
+  <rect x="233" y="498" width="294" height="14" fill="#2f8f5b" stroke="#1b5e3a"/>
+  <rect x="250" y="498" width="10" height="14" fill="#f4f6f8"/>
+  <rect x="500" y="498" width="10" height="14" fill="#f4f6f8"/>
+  <text x="380" y="494" class="lbl" text-anchor="middle" opacity="0">board</text>
+
+  <!-- left wire -->
+  <path d="M372 632 L372 546 Q372 528 350 526 L275 520" stroke="#2b2f33" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M272 522 L255 522 L255 476" stroke="#d98b3a" stroke-width="4" stroke-linejoin="round" fill="none"/>
+  <polygon points="241,498 269,498 259,483 251,483" fill="#aeb8c2" stroke="#7b8794"/>
+  <rect x="248" y="510" width="44" height="18" rx="4" class="tube"/>
+
+  <!-- right wire -->
+  <path d="M388 632 L388 546 Q388 528 410 526 L485 520" stroke="#2b2f33" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M488 522 L505 522 L505 476" stroke="#d98b3a" stroke-width="4" stroke-linejoin="round" fill="none"/>
+  <polygon points="491,498 519,498 509,483 501,483" fill="#aeb8c2" stroke="#7b8794"/>
+  <rect x="468" y="510" width="44" height="18" rx="4" class="tube"/>
+
+  <text x="380" y="662" class="lbl" text-anchor="middle">down to the switches</text>
+
+  <!-- marker 1: solder joint -->
+  <circle cx="545" cy="465" r="11" fill="#1f2933"/><text x="545" y="465" class="num">1</text>
+  <line x1="535" y1="469" x2="520" y2="486" class="lead"/>
+  <!-- marker 2: sleeve -->
+  <circle cx="205" cy="520" r="11" fill="#1f2933"/><text x="205" y="520" class="num">2</text>
+  <line x1="216" y1="520" x2="247" y2="520" class="lead"/>
+  <!-- marker 3: gap -->
+  <line x1="527" y1="512" x2="585" y2="512" class="lead" stroke-dasharray="3 3"/>
+  <line x1="565" y1="513" x2="565" y2="539" class="lead"/>
+  <line x1="560" y1="518" x2="565" y2="513" class="lead"/><line x1="570" y1="518" x2="565" y2="513" class="lead"/>
+  <line x1="560" y1="534" x2="565" y2="539" class="lead"/><line x1="570" y1="534" x2="565" y2="539" class="lead"/>
+  <circle cx="598" cy="526" r="11" fill="#1f2933"/><text x="598" y="526" class="num">3</text>
+  <!-- marker 4: slot -->
+  <line x1="338" y1="582" x2="422" y2="582" class="lead"/>
+  <line x1="338" y1="577" x2="338" y2="587" class="lead"/>
+  <line x1="422" y1="577" x2="422" y2="587" class="lead"/>
+  <circle cx="312" cy="592" r="11" fill="#1f2933"/><text x="312" y="592" class="num">4</text>
+  <line x1="322" y1="588" x2="338" y2="583" class="lead"/>
+  <!-- marker 5: board supports -->
+  <circle cx="380" cy="452" r="11" fill="#1f2933"/><text x="380" y="452" class="num">5</text>
+  <line x1="380" y1="463" x2="380" y2="496" class="lead"/>
+
+  <!-- numbered notes -->
+  <circle cx="700" cy="443" r="11" fill="#1f2933"/><text x="700" y="443" class="num">1</text>
+  <text x="722" y="448" class="body">Solder joint on the top face of the board.</text>
+  <text x="722" y="466" class="body">It stays exposed; it is 3.3 V and harmless.</text>
+
+  <circle cx="700" cy="493" r="11" fill="#1f2933"/><text x="700" y="493" class="num">2</text>
+  <text x="722" y="498" class="body">The sleeve covers the end of the insulation</text>
+  <text x="722" y="516" class="body">and the ~1 mm of bare copper under the board.</text>
+
+  <circle cx="700" cy="543" r="11" fill="#1f2933"/><text x="700" y="543" class="num">3</text>
+  <text x="722" y="548" class="body">Gap under the board: 2 mm with one foam pad.</text>
+  <text x="722" y="566" class="body">Stack two pads (4 mm) if the wires bind.</text>
+
+  <circle cx="700" cy="593" r="11" fill="#1f2933"/><text x="700" y="593" class="num">4</text>
+  <text x="722" y="598" class="body">6 mm slot: wires come up here and fan out to</text>
+  <text x="722" y="616" class="body">the left and right pad rows of the board.</text>
+
+  <circle cx="700" cy="643" r="11" fill="#1f2933"/><text x="700" y="643" class="num">5</text>
+  <text x="722" y="648" class="body">The board rests on foam pads at its two short</text>
+  <text x="722" y="666" class="body">ends (out of view in this cross-section).</text>
+
+  <!-- ===================== Section C: checks ===================== -->
+  <text x="30" y="724" class="sec">Checks and notes</text>
+  <text x="30" y="752" class="body">•  Strip no more than 3 mm. Less bare copper means less to cover and less to short.</text>
+  <text x="30" y="778" class="body">•  The GND tail gets the same treatment, soldered to a GND pad.</text>
+  <text x="30" y="804" class="body">•  Before sticking the board down, put the multimeter on continuity between neighbouring pads: no beep.</text>
+  <text x="30" y="830" class="body">•  The tube is insurance, not a connection. Skipping it still works if you strip short and run the check above.</text>
+  <text x="30" y="856" class="body">•  If the board arrives with pin headers, solder the wire to the pin and cover pin and joint with the tube. This diagram then changes.</text>
+  <text x="30" y="882" class="cap">Illustrative, not to scale. Pad layout is assumed because the board listing could not be opened.</text>
+</svg>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .panel { fill: #f5f7fa; stroke: #cbd2d9; stroke-width: 1.5; }
+    .t { font-size: 22px; font-weight: 700; fill: #1f2933; }
+    .l { font-size: 14px; fill: #323f4b; }
+    .s { font-size: 13px; fill: #52606d; }
+    .ok { font-size: 15px; font-weight: 700; fill: #1b7f3b; }
+    .bad { font-size: 15px; font-weight: 700; fill: #c62828; }
+    .leg { fill: #b8bfc6; stroke: #7b8794; stroke-width: 1.2; }
+    .body { fill: #9aa5b1; stroke: #616e7c; stroke-width: 1.5; }
+    .ins { fill: #2a2a2a; }
+    .cu { fill: #d9893b; }
+    .sol { fill: #dfe3e8; stroke: #7b8794; stroke-width: 1.2; }
+    .arrow { stroke: #52606d; stroke-width: 1.4; fill: none; marker-end: url(#ah); }
+  </style>
+  <defs>
+    <marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#52606d"/></marker>
+  </defs>
+  <rect width="1000" height="700" fill="#ffffff"/>
+  <text x="30" y="34" class="t" style="font-size:26px">Soldering a wire to a switch leg</text>
+  <text x="30" y="56" class="s">Side view, schematic, not to scale. Switch upside down or plate flipped, so the legs point toward you.</text>
+
+  <!-- panel 1: strip and twist -->
+  <g transform="translate(30,75)">
+    <rect class="panel" width="470" height="290" rx="10"/>
+    <text x="16" y="30" class="t">1. Strip and twist the wire</text>
+    <!-- loose strands -->
+    <rect class="ins" x="30" y="80" width="90" height="26" rx="4"/>
+    <g stroke="#d9893b" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M120 86 L170 74"/><path d="M120 90 L172 84"/><path d="M120 93 L174 92"/><path d="M120 97 L172 101"/><path d="M120 101 L170 110"/>
+      <path d="M120 88 L166 70"/><path d="M120 103 L164 114"/>
+    </g>
+    <text x="30" y="140" class="l">Just stripped: the thin strands</text>
+    <text x="30" y="158" class="l">spread out and stick out sideways.</text>
+    <path d="M200 93 L250 93" class="arrow"/>
+    <text x="196" y="76" class="s">roll between</text>
+    <text x="196" y="112" class="s">two fingers</text>
+    <!-- twisted -->
+    <rect class="ins" x="270" y="80" width="90" height="26" rx="4"/>
+    <rect class="cu" x="360" y="86" width="56" height="14" rx="3"/>
+    <g stroke="#a95f1a" stroke-width="1.4"><path d="M368 86 L374 100"/><path d="M380 86 L386 100"/><path d="M392 86 L398 100"/><path d="M404 86 L410 100"/></g>
+    <text x="270" y="140" class="l">Twisted: one tight bundle,</text>
+    <text x="270" y="158" class="l">3 to 4 mm of bare copper.</text>
+    <!-- why -->
+    <rect x="30" y="190" width="410" height="86" rx="8" fill="#ffffff" stroke="#cbd2d9"/>
+    <text x="44" y="214" class="l" font-weight="700">Why twist?</text>
+    <text x="44" y="232" class="l">A wire is made of many hair-thin strands. If they stay</text>
+    <text x="44" y="249" class="l">loose, one can miss the solder or touch a neighbour pad.</text>
+    <text x="44" y="266" class="l">Twisted, they act as one wire.</text>
+  </g>
+
+  <!-- panel 2: tin the leg -->
+  <g transform="translate(530,75)">
+    <rect class="panel" width="470" height="290" rx="10"/>
+    <text x="16" y="30" class="t">2. Tin the leg</text>
+    <rect class="body" x="150" y="55" width="190" height="55" rx="4"/>
+    <text x="245" y="88" class="l" text-anchor="middle">switch body</text>
+    <rect class="leg" x="225" y="110" width="10" height="95"/>
+    <!-- blob on leg -->
+    <ellipse class="sol" cx="230" cy="190" rx="9" ry="14"/>
+    <!-- iron -->
+    <line x1="238" y1="176" x2="340" y2="120" stroke="#3e4c59" stroke-width="12" stroke-linecap="round"/>
+    <line x1="340" y1="120" x2="420" y2="76" stroke="#d9893b" stroke-width="22" stroke-linecap="round"/>
+    <text x="380" y="140" class="l">iron tip</text>
+    <!-- solder wire -->
+    <path d="M110 224 Q170 218 220 196" stroke="#9aa5b1" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="40" y="222" class="l">solder</text>
+    <text x="40" y="239" class="s">(tin wire)</text>
+    <text x="16" y="262" class="l">Iron on the leg 1 to 2 s, touch the solder to the leg,</text>
+    <text x="16" y="280" class="l">then pull both away.</text>
+  </g>
+
+  <!-- panel 3: join -->
+  <g transform="translate(30,385)">
+    <rect class="panel" width="470" height="290" rx="10"/>
+    <text x="16" y="30" class="t">3. Join wire and leg</text>
+    <rect class="body" x="150" y="55" width="190" height="55" rx="4"/>
+    <text x="245" y="88" class="l" text-anchor="middle">switch body</text>
+    <rect class="leg" x="225" y="110" width="10" height="95"/>
+    <!-- wire coming from left, bare end against leg -->
+    <rect class="ins" x="40" y="176" width="100" height="22" rx="4"/>
+    <rect class="cu" x="140" y="180" width="85" height="14" rx="3"/>
+    <!-- solder joint -->
+    <path d="M212 168 Q232 160 252 168 L252 206 Q232 214 212 206 Z" class="sol"/>
+    <!-- iron -->
+    <line x1="256" y1="196" x2="340" y2="150" stroke="#3e4c59" stroke-width="12" stroke-linecap="round"/>
+    <line x1="340" y1="150" x2="420" y2="106" stroke="#d9893b" stroke-width="22" stroke-linecap="round"/>
+    <text x="345" y="185" class="l">iron on leg + wire</text>
+    <text x="40" y="224" class="s">tinned wire laid against the tinned leg</text>
+    <text x="16" y="256" class="l">Iron on both for about 1 s. The old solder melts and flows together.</text>
+    <text x="16" y="276" class="l">Iron away, then hold the wire still for 2 to 3 s while it sets.</text>
+  </g>
+
+  <!-- panel 4: good vs cold -->
+  <g transform="translate(530,385)">
+    <rect class="panel" width="470" height="290" rx="10"/>
+    <text x="16" y="30" class="t">4. Check the joint</text>
+    <!-- good -->
+    <rect class="leg" x="85" y="60" width="10" height="110"/>
+    <rect class="cu" x="30" y="120" width="55" height="14" rx="3"/>
+    <path d="M70 128 Q86 112 95 100 Q104 112 112 128 Q104 146 95 150 Q86 146 70 128 Z" class="sol" style="fill:#eef1f4"/>
+    <path d="M82 118 Q90 110 94 106" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="30" y="198" class="ok">Good</text>
+    <text x="30" y="217" class="s">shiny and smooth,</text>
+    <text x="30" y="233" class="s">spreads over wire and leg</text>
+    <!-- cold -->
+    <rect class="leg" x="325" y="60" width="10" height="110"/>
+    <rect class="cu" x="270" y="120" width="42" height="14" rx="3"/>
+    <circle cx="354" cy="124" r="15" fill="#8a9099" stroke="#52606d" stroke-width="1.2"/>
+    <text x="270" y="198" class="bad">Cold joint</text>
+    <text x="270" y="217" class="s">dull, grainy or a ball,</text>
+    <text x="270" y="233" class="s">gap between wire and leg</text>
+    <text x="16" y="266" class="l">Cold joint: reheat 1 s and add a little solder, or redo it.</text>
+    <text x="16" y="283" class="s">Always give the wire a gentle tug after it cools.</text>
+  </g>
+</svg>

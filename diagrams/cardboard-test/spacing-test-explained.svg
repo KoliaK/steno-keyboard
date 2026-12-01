@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" width="760" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="760" height="800" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c1121f"/></marker></defs>
+<text x="20" y="32" font-size="20" font-weight="600" fill="#111">Spacing test: what to cut in the cardboard (enlarged 8x)</text>
+<text x="20" y="54" font-size="13" fill="#444">Three columns, 19 mm apart. Each column has two holes (top row, second row). Only the gap between the two holes changes.</text>
+<rect x="202.0" y="182.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="202.0" y="318.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="214.0" y="194.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M262 250H278M270 242V258" stroke="#2a6fdb" stroke-width="1.5"/>
+<rect x="214.0" y="330.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M262 386H278M270 378V394" stroke="#2a6fdb" stroke-width="1.5"/>
+<rect x="354.0" y="182.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="354.0" y="326.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="366.0" y="194.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M414 250H430M422 242V258" stroke="#2a6fdb" stroke-width="1.5"/>
+<rect x="366.0" y="338.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M414 394H430M422 386V402" stroke="#2a6fdb" stroke-width="1.5"/>
+<rect x="506.0" y="182.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="506.0" y="334.0" width="136" height="136" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="2.0,1.2"/>
+<rect x="518.0" y="194.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M566 250H582M574 242V258" stroke="#2a6fdb" stroke-width="1.5"/>
+<rect x="518.0" y="346.0" width="112" height="112" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<path d="M566 402H582M574 394V410" stroke="#2a6fdb" stroke-width="1.5"/>
+<text x="270" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#111">Column 1</text>
+<text x="270" y="134" font-size="14" text-anchor="middle" fill="#c1121f">pitch 17 mm</text>
+<text x="422" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#111">Column 2</text>
+<text x="422" y="134" font-size="14" text-anchor="middle" fill="#c1121f">pitch 18 mm</text>
+<text x="574" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#111">Column 3</text>
+<text x="574" y="134" font-size="14" text-anchor="middle" fill="#c1121f">pitch 19 mm</text>
+<line x1="270" y1="162" x2="422" y2="162" stroke="#c1121f" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="346.0" y="156" font-size="12" text-anchor="middle" fill="#c1121f">19 mm (centre to centre)</text>
+<line x1="170" y1="250" x2="170" y2="386" stroke="#c1121f" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="162" y1="250" x2="270" y2="250" stroke="#c1121f" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="162" y1="386" x2="270" y2="386" stroke="#c1121f" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="162" y="312.0" font-size="12" text-anchor="end" fill="#c1121f">pitch =</text>
+<text x="162" y="327.0" font-size="12" text-anchor="end" fill="#c1121f">centre to centre</text>
+<text x="652" y="254" font-size="13" fill="#111" text-anchor="start">top row</text>
+<text x="652" y="406" font-size="13" fill="#111" text-anchor="start">second row</text>
+<text x="270" y="500.0" font-size="13" font-weight="600" text-anchor="middle" fill="#111">caps touch</text>
+<text x="270" y="516.0" font-size="12" text-anchor="middle" fill="#444">0 mm gap</text>
+<text x="422" y="500.0" font-size="13" font-weight="600" text-anchor="middle" fill="#111">1 mm gap</text>
+<text x="422" y="516.0" font-size="12" text-anchor="middle" fill="#444">between caps</text>
+<text x="574" y="500.0" font-size="13" font-weight="600" text-anchor="middle" fill="#111">2 mm gap</text>
+<text x="574" y="516.0" font-size="12" text-anchor="middle" fill="#444">between caps</text>
+<rect x="20" y="640" width="720" height="140" rx="8" fill="#f6f6f6" stroke="#ddd"/>
+<rect x="40" y="654" width="28" height="28" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="86" y="673" font-size="13" fill="#111">Black square = the hole you cut: 14 x 14 mm</text>
+<rect x="37" y="690" width="34" height="34" fill="#f4a261" fill-opacity="0.25" stroke="#e07a1f" stroke-width="1.5" stroke-dasharray="4,2"/>
+<text x="86" y="712" font-size="13" fill="#111">Orange dashed = keycap base seen from above: 17 x 17 mm, centred on the hole</text>
+<path d="M44 745H64M54 735V755" stroke="#2a6fdb" stroke-width="1.5"/>
+<text x="86" y="750" font-size="13" fill="#111">Blue cross = hole centre (where the switch sits)</text>
+<text x="86" y="770" font-size="12" fill="#444">Horizontal gap between caps is always 2 mm (19 - 17). Test each column with one fingertip on H+R.</text>
+</svg>

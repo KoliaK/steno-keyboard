@@ -1,0 +1,47 @@
+# Builds the steno25 firmware with GitHub Actions.
+# Copy this file to .github/workflows/build_steno25.yml in the qmk_firmware fork,
+# commit and push. Then run it from the fork's Actions tab ("Build steno25
+# firmware", Run workflow). It also runs on pushes that touch the keyboard folder.
+#
+# Modelled on QMK's own userspace build workflow (same container image, same
+# dependency and qmk_home steps, same action versions), adapted to build inside
+# the firmware repo. Not run yet.
+name: Build steno25 firmware
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'keyboards/handwired/steno25/**'
+      - '.github/workflows/build_steno25.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build steno25
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli:latest
+
+    steps:
+      - name: Checkout QMK Firmware
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      - name: Install QMK CLI dependencies
+        run: pip install -r requirements.txt
+
+      - name: Configure QMK CLI
+        run: qmk config user.qmk_home=$GITHUB_WORKSPACE
+
+      - name: Build
+        run: qmk compile -kb handwired/steno25 -km default
+
+      - name: Upload firmware
+        uses: actions/upload-artifact@v7
+        with:
+          name: steno25-firmware
+          path: '*.uf2'
+          if-no-files-found: error
