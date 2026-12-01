@@ -42,7 +42,7 @@ Repo layout (one folder per kind of thing; every diagram lives under `diagrams/`
 
 ```text
 CLAUDE.md                  this file
-docs/                      ROADMAP, SOFTWARE-PLAN (pin map), PLAN-REVIEW
+docs/                      ROADMAP, SOFTWARE-PLAN (pin map), PLAN-REVIEW, SOLDERING-GUIDE
 firmware/                  steno25/ (QMK source), build_steno25.yml, compiled-backups/
 diagrams/                  README.md lists every diagram
   plate/                   final-layout map, measures tables, generator script
@@ -61,6 +61,7 @@ debugging/                 local screenshots, not tracked
 | `docs/ROADMAP.md` | Phased roadmap with checkboxes |
 | `docs/SOFTWARE-PLAN.md` | Software decision (QMK + Plover), pin map, flashing and test steps |
 | `docs/PLAN-REVIEW.md` | Review of the plan, parts list and references, with dated decisions |
+| `docs/SOLDERING-GUIDE.md` | Best solder type, flux types and suggested soldering materials for future projects (2026-12-01) |
 
 ### Firmware (`firmware/`)
 
