@@ -44,6 +44,19 @@ SAC305 (Sn96.5 / Ag3 / Cu0.5) or Sn99.3 / Cu0.7. Melts at about 217 to 227 C, so
 | Third hand or PCB holder, fine tweezers, flush cutters | Suggested |
 | Fume fan or open window, safety glasses | Suggested |
 
+## Candidate purchase: DS Tools 0.8 mm tube (checked 2026-12-02)
+
+Brazilian marketplace listing, "Tubo De Solda Em Fio 0,8mm Best 183msx08", R$ 21.73 at the time, sold by DS TOOLS. Data below is the seller's listing text (not yet checked against the tube label):
+
+| Field | Value |
+|---|---|
+| Alloy | Sn63Pb37 (63/37 tin-lead) |
+| Diameter | 0.8 mm |
+| Flux content | 2.4% (a normal amount for a rosin core) |
+| Flux type (no-clean, RMA or RA) | Not stated: unknown, so clean with isopropyl alcohol until the tube label says no-clean |
+
+Verdict: fits the recommendation above (63/37, 0.8 mm). Confirm the alloy and flux type on the tube label when it arrives. Optional: the owner's Vonder 1 mm roll already works for keyboards.
+
 ## Quick rules
 
 - Tin the tip, heat the joint (pad and pin together), feed solder to the joint and not to the tip, remove solder first and then the iron.
