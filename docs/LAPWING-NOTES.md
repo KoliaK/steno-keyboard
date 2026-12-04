@@ -25,6 +25,30 @@ Dictionaries cannot change that. Decision: both left `S` keys send `STN_S2` in `
 Examples of `#*`: `T-L` is `it will`, `T*L` is `it'll`, so `*#` after `T-L` gives `it'll`. `W` is `with`, `W*` is the
 fingerspelled `w`, so `*#` after `W` gives `w`. It is not a bug: the starred stroke is a different entry.
 
+## Quotes and apostrophes
+
+Tested on the keyboard (owner, 2026-12-04): `KR-RG` / `KR*RG` for single quotes and `KW-GS` / `KW*GS` for double
+quotes open and close correctly. The pattern is `{~|X^}` opens, `{^~|X}` closes. The other rows are read from the
+dictionary and not tested. An earlier version of this table had open and close swapped; it was wrong.
+
+| Output | Stroke | Entry |
+|---|---|---|
+| open `'` (space before, attached to the next word) | `KR-RG` | `{~\|'^}` |
+| close `'` (no space, attached to the previous word) | `KR*RG` | `{^~\|'}` |
+| open `"` | `KW-GS` | `{~\|"^}` |
+| close `"` | `KW*GS` | `{^~\|"}` |
+| open `"` and capitalize the next word | `KW-BGS` | `{} " {^}{-\|}` |
+| open `'` and capitalize the next word | `KW*BGS` | `{} ' {^}{-\|}` |
+| `,` then open `"` | `KWR-GS` | `{,} {~\|"^}` |
+| `.` then `"`, next word capitalized (sentence ends inside the quote) | `KWR*BGS` | `{^}."{-\|}` |
+| `"` then capitalize the next word (not tested; same idea as `KW-BGS`) | `SKWHA*FP` | `"{^}{-\|}` |
+| `'s` suffix | `AES` | `{^'s}` |
+
+Contractions are whole-word entries, not an apostrophe stroke plus letters. Many are the base word with `*` added,
+so `*#` after the plain stroke gives them: `T*S` is `it's`, `T*L` is `it'll`, `THA*S` is `that's`. Others are plain
+briefs: `n't` words use `-PBT` (`KAPBT` can't, `S-PBT` isn't, `TKEUPBT` didn't, `WOEPBT` won't, `TKOEPBT` don't),
+and `AOEUPL` is `I'm`, `AOEUF` is `I've`, `AOEUL` is `I'll`. To find one, search the word in the Dictionaries lookup.
+
 ## Fingerspelling
 
 | Output | Stroke |
