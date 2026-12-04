@@ -42,7 +42,7 @@ Repo layout (one folder per kind of thing; every diagram lives under `diagrams/`
 
 ```text
 CLAUDE.md                  this file
-docs/                      ROADMAP, SOFTWARE-PLAN (pin map), PLAN-REVIEW, SOLDERING-GUIDE
+docs/                      ROADMAP, SOFTWARE-PLAN (pin map), PLAN-REVIEW, SOLDERING-GUIDE, LAPWING-NOTES
 firmware/                  steno25/ (QMK source), build_steno25.yml, compiled-backups/
 diagrams/                  README.md lists every diagram
   plate/                   final-layout map, measures tables, generator script
@@ -62,6 +62,7 @@ debugging/                 local screenshots, not tracked
 | `docs/SOFTWARE-PLAN.md` | Software decision (QMK + Plover), pin map, flashing and test steps |
 | `docs/PLAN-REVIEW.md` | Review of the plan, parts list and references, with dated decisions |
 | `docs/SOLDERING-GUIDE.md` | Best solder type, flux types and suggested soldering materials for future projects (2026-12-01) |
+| `docs/LAPWING-NOTES.md` | Lapwing in Plover (2026-12-04): the `S1` key map and the `STN_S2` decision, `#` and `#*` strokes, fingerspelling strokes, `KWR` as a linker |
 
 ### Firmware (`firmware/`)
 
