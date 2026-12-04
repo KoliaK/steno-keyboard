@@ -71,6 +71,7 @@ debugging/                 local screenshots, not tracked
 | `firmware/build_steno25.yml` | GitHub Actions workflow to copy into the `qmk_firmware` fork's `.github/workflows/`; builds `steno25` and uploads the `.uf2`; pushed as 7f4351c; first run succeeded 2026-11-22 |
 | `firmware/compiled-backups/2026-11-22/handwired_steno25_default.uf2` | The compiled firmware from the first successful build: 54,272 bytes, sha256 `75cae09df4f67296713bb32c00407944de923a132d7df87bfc1c7c516f6e05c5`. A valid RP2040 UF2. Flashed 2026-11-24: the board boots, shows up as `COM10` (VID/PID FEED:5025) and Plover reads correct strokes from it |
 | `firmware/compiled-backups/2026-11-27/handwired_steno25_default.uf2` | Backup of the firmware flashed on 2026-11-27 (owner): built from fork commit 610e3c4 for the 26-key final layout; 54,784 bytes, sha256 `5e9d1096bac5c3408d1d463d8ce30fd5763ff2306aae86cc8b3138ac6c23e1f6`. A valid RP2040 UF2 (107 blocks, family `0xE48BFF56`). Flashed in the finished keyboard, which works (owner, 2026-11-30) |
+| `firmware/compiled-backups/2026-12-04/handwired_steno25_default.uf2` | Backup of the firmware flashed on 2026-12-04 (owner): built from fork commit 7b5a15a (both left `S` keys `STN_S2` for Lapwing, desk layer reworked); 54,784 bytes, sha256 `afede4c63c6e47a5c04671695868a5716f1e3d381c4cf76d2405526faa31632b`. A valid RP2040 UF2 (107 blocks, family `0xE48BFF56`). Flashed, works (owner) |
 
 ### Diagrams: plate (`diagrams/plate/`)
 
@@ -206,6 +207,8 @@ Details and dated decisions are in `docs/PLAN-REVIEW.md`; the task list is in
   bootloader = MOD + `#` + `Z` as a two-key chord (custom keycodes in `keymap.c`), not a single key.
   Desk layer (owner, 2026-11-27): H copy, P paste, A cut, O Space, E undo, U redo, F Ctrl+A, Alt/Ctrl/Shift on K/W/R, Alt+Tab on the outer
   left second-row S, Esc, Tab, arrows, PgUp/PgDn, Delete, L Ctrl+Backspace; Home/End dropped; no free keys. Volume and mouse keys: owner does not want them.
+  Reworked 2026-12-04 (owner; flashed and working; see the Lapwing entry below): P copy, H paste (swapped), T Shift, K Ctrl, W Alt, R Tab (Alt+Tab is a chord), outer left second-row S = Win, L Ctrl+S (Ctrl+Backspace dropped, already in steno). A one-key `LALT(KC_TAB)` closed the switcher at once.
+- Lapwing (owner, 2026-12-04): the plover-lapwing-aio plugin (v1.5.0) is installed. Its Gemini PR key map sends `S1` (top-left key) as `#` and only `S2` as `S`; dictionaries cannot fix that (it is the system file `plover_lapwing/system.py`). Decision: both left `S` keys send `STN_S2` in the steno layer, so the thumb `#` is the only `#` (standard Plover treats S1 and S2 alike, so it works there too). Lapwing strokes that need the top-left `#` use the thumb key. A lone `#` stroke repeats the last translation (tested). Fork commit 7b5a15a, flashed and working 2026-12-04.
 - Final layout (owner, 2026-11-27; the tilted-hands part is superseded 2026-11-28 by the straight rows, the tray, plate and standoff facts still hold; photo `reference_files/building-process-photos/final-layout-idea.jpg`): each hand a
   rigid 2-row block tilted about 28 degrees (rows rise toward the outside; left 4 columns S T P H, right 5 columns
   F P L T D), the two `*` keys stacked on the centre line, 5 thumb keys on an arc, RP2040 above the star keys, USB-C up.

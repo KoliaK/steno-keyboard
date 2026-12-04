@@ -28,7 +28,7 @@ S K W R * R B G S Z
 MOD
 ```
 
-The left `S` and the `*` each exist as two switches, one per row, and both send the same steno key. `MOD` (GP15) is a hold-layer key: while it is held, the keyboard types ordinary keys (arrows, Backspace, Enter, copy and paste, Alt+Tab and so on) instead of steno, so you do not need a second keyboard on the desk. The bootloader is a two-key chord (`MOD` + `#` + `Z`), so it cannot be hit by accident.
+The left `S` and the `*` each exist as two switches, one per row, and both send the same steno key. `MOD` (GP15) is a hold-layer key: while it is held, the keyboard types ordinary keys (arrows, Backspace, Enter, copy and paste, Alt+Tab as a two-key chord and so on) instead of steno, so you do not need a second keyboard on the desk. The bootloader is a two-key chord (`MOD` + `#` + `Z`), so it cannot be hit by accident.
 
 ## What is in the repo
 

@@ -41,20 +41,20 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // The 26th key is called MOD: it is MO(DESK), held to reach the DESK layer.
     [STENO] = LAYOUT(
         MO(DESK),
-        STN_S1, STN_TL, STN_PL, STN_HL, STN_ST1, STN_FR, STN_PR, STN_LR, STN_TR, STN_DR,
+        STN_S2, STN_TL, STN_PL, STN_HL, STN_ST1, STN_FR, STN_PR, STN_LR, STN_TR, STN_DR,
         STN_S2, STN_KL, STN_WL, STN_RL, STN_ST2, STN_RR, STN_BR, STN_GR, STN_SR, STN_ZR,
                         STN_A,  STN_O,  STN_N1,  STN_E,  STN_U
     ),
     // DESK layer, DRAFT (owner chose the set on 2026-11-27): hold MOD for ordinary keys. KC_NO keeps the steno
     // keys silent while MOD is held. Bootloader: MOD + # + Z (see above).
-    //   left hand:  S Esc | T Tab | P paste | H copy | S(outer, second row) Alt+Tab | K Alt | W Ctrl | R Shift
+    //   left hand:  S Esc | T Shift | P copy | H paste | S(outer, second row) Win | K Ctrl | W Alt | R Tab
     //   thumbs:     A cut | O Space | # (boot chord) | E undo | U redo
     //   stars:      top Backspace, bottom Enter
-    //   right hand: F Ctrl+A, P Up, L Ctrl+Backspace, T PageUp, D Delete | R Left, B Down, G Right, S PageDown | Z (boot chord)
+    //   right hand: F Ctrl+A, P Up, L Ctrl+S, T PageUp, D Delete | R Left, B Down, G Right, S PageDown | Z (boot chord)
     [DESK] = LAYOUT(
         KC_TRNS,
-        KC_ESC,  KC_TAB,  LCTL(KC_V), LCTL(KC_C), KC_BSPC, LCTL(KC_A), KC_UP,   LCTL(KC_BSPC), KC_PGUP, KC_DEL,
-        LALT(KC_TAB), KC_LALT, KC_LCTL,   KC_LSFT,    KC_ENT,  KC_LEFT, KC_DOWN, KC_RGHT, KC_PGDN, BOOT_KEY2,
+        KC_ESC,  KC_LSFT, LCTL(KC_C), LCTL(KC_V), KC_BSPC, LCTL(KC_A), KC_UP,   LCTL(KC_S),    KC_PGUP, KC_DEL,
+        KC_LGUI,      KC_LCTL, KC_LALT,   KC_TAB,     KC_ENT,  KC_LEFT, KC_DOWN, KC_RGHT, KC_PGDN, BOOT_KEY2,
                           LCTL(KC_X), KC_SPC, BOOT_KEY1, LCTL(KC_Z), LCTL(KC_Y)
     ),
 };
