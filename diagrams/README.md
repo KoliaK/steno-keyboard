@@ -34,6 +34,8 @@ Every diagram and generator script of the project lives here, one folder per top
 |---|---|
 | `stroke-anatomy.svg` | Dark (Gruvbox) diagram, 1700 x 1206: how a stroke is built in the three cheat sheets (`docs/cheatsheets/`), drawn on the 26-key layout. Key colour = role (starter, `A`/`O`, `*`, `E`/`U`, pattern or ender, modifiers); bright keys with a light outline = the keys pressed in the example; six verified examples per dictionary |
 | `make_stroke_anatomy.py` | Generates it (`python make_stroke_anatomy.py <output folder>`); strokes and results were checked against the Python dictionaries on 2026-12-05 |
+| `jeff-phrasing-card.svg` | Dark (Gruvbox) one-page practice card for Jeff's phrasing, A4 landscape (297 x 210 mm, viewBox 1485 x 1050): rungs 1 to 5 (who + go, more verbs, past with `D`, middle keys, structure keys). Stroke colour = role (starter aqua, middle orange, structure purple, ender yellow); 44 strokes. Same content as `docs/cheatsheets/JEFF-PHRASING-CARD.md` |
+| `make_jeff_card.py` | Generates it (`python make_jeff_card.py <output folder> [path to jeff-phrasing.py]`); runs every stroke through the real `lookup` first and stops on a mismatch (default path `%LOCALAPPDATA%/plover/plover/jeff-phrasing.py`) |
 
 ## `outdated/` — superseded, kept for history
 

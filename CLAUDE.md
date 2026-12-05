@@ -68,6 +68,7 @@ debugging/                 local screenshots, not tracked
 | `docs/cheatsheets/SYMBOLS-CHEATSHEET.md` | Symbol strokes (2026-12-05): every printable ASCII symbol is in Emily's symbols (`emily-symbols.py`, starter `SKWH`), not in the Lapwing JSON; quick table for code (`{` `}` `\|` `/` `\`), how A/O/`*`/E/U change the output, full table checked with the real lookup code; nothing needed in `user.json` |
 | `docs/cheatsheets/JEFF-PHRASING-CHEATSHEET.md` | Jeff's phrasing (2026-12-05): how a phrasing stroke is built (starter + `A`/`O`/`*` + `E`/`U`/`F` + verb ender), starters, middle x structure matrix, short forms, all 199 enders, the 34 Lapwing words it hides; every example run through the real lookup code |
 | `docs/cheatsheets/EMILY-MODIFIERS-CHEATSHEET.md` | Emily's modifiers (2026-12-05): one-stroke shortcuts (key on the left hand, `F` Ctrl / `R` Shift / `P` Super / `B` Alt, ending `LGTS`), letters, digits, F-keys, symbols and arrows; strokes checked with the real lookup code |
+| `docs/cheatsheets/JEFF-PHRASING-CARD.md` | One-page practice card for Jeff's phrasing (2026-12-05): rungs 1 to 5 (who + go, more verbs, past with `D`, middle keys, structure keys), every stroke checked with the real lookup code |
 | `docs/JAVELIN-NOTES.md` | Javelin (2026-12-05, from reading its source, nothing run on the board): how it works, how its console starts (`start_javelin_console`), built-in `suggestion` and `paper_tape` events, idea for a suggestion window, open items for a future Javelin + Lapwing flash |
 
 ### Firmware (`firmware/`)
@@ -111,6 +112,8 @@ debugging/                 local screenshots, not tracked
 |---|---|
 | `diagrams/cheatsheets/stroke-anatomy.svg` | Dark Gruvbox diagram (2026-12-05): how a stroke is built in the Symbols, Jeff phrasing and Emily modifiers sheets, drawn on the 26-key layout, key colour = role, pressed keys of one example outlined, six verified examples each |
 | `diagrams/cheatsheets/make_stroke_anatomy.py` | Generates it (`python make_stroke_anatomy.py <output folder>`) |
+| `diagrams/cheatsheets/jeff-phrasing-card.svg` | Dark Gruvbox one-page practice card (2026-12-05), A4 landscape: Jeff phrasing rungs 1 to 5, same content as `docs/cheatsheets/JEFF-PHRASING-CARD.md`; 44 strokes checked with the real lookup |
+| `diagrams/cheatsheets/make_jeff_card.py` | Generates it (`python make_jeff_card.py <output folder> [path to jeff-phrasing.py]`); verifies every stroke against `jeff-phrasing.py` and stops on a mismatch |
 
 ### Diagrams: outdated (`diagrams/outdated/`)
 
