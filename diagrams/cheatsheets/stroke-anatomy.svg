@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1206" width="1700" height="1206" role="img" aria-label="How a stroke is built in the three steno cheat sheets">
+<rect width="1700" height="1206" fill="#282828"/>
+<text x="40" y="52" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="700" fill="#ebdbb2">How a stroke is built</text>
+<text x="40" y="84" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="17" fill="#a89984">The three cheat sheets on the 26-key layout. Colour = role of the key; bright keys with a light outline = pressed in the example.</text>
+<text x="40" y="106" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">Both left S keys send S (STN_S2). Grey keys are not used by that dictionary.</text>
+<rect x="30" y="120" width="1640" height="330" rx="14" fill="#32302f" stroke="#504945" stroke-width="2"/>
+<circle cx="68" cy="158" r="17" fill="#fabd2f"/>
+<text x="68" y="165" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#282828">1</text>
+<text x="96" y="166" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#ebdbb2">Symbols (Emily&#x27;s symbols)</text>
+<text x="1640" y="165" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" fill="#928374">docs/cheatsheets/SYMBOLS-CHEATSHEET.md</text>
+<rect x="60" y="210" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="85.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="118" y="210" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="143.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">T</text>
+<rect x="176" y="210" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="201.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">P</text>
+<rect x="234" y="210" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="259.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">H</text>
+<rect x="292" y="210" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="210" width="50" height="50" rx="9" fill="#83a598" stroke="#ebdbb2" stroke-width="3"/>
+<text x="375.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">F</text>
+<rect x="408" y="210" width="50" height="50" rx="9" fill="#83a598" stroke="#ebdbb2" stroke-width="3"/>
+<text x="433.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">P</text>
+<rect x="466" y="210" width="50" height="50" rx="9" fill="#83a598" stroke="#ebdbb2" stroke-width="3"/>
+<text x="491.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">L</text>
+<rect x="524" y="210" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="549.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">T</text>
+<rect x="582" y="210" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="607.0" y="243" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">D</text>
+<rect x="60" y="268" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="85.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">S</text>
+<rect x="118" y="268" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="143.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">K</text>
+<rect x="176" y="268" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="201.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">W</text>
+<rect x="234" y="268" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="259.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">R</text>
+<rect x="292" y="268" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="268" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="375.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">R</text>
+<rect x="408" y="268" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="433.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">B</text>
+<rect x="466" y="268" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="491.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">G</text>
+<rect x="524" y="268" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="549.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="582" y="268" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="607.0" y="301" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">Z</text>
+<rect x="176" y="338" width="50" height="50" rx="9" fill="#fabd2f" fill-opacity="0.22" stroke="#fabd2f" stroke-width="2"/>
+<text x="201.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">A</text>
+<rect x="234" y="338" width="50" height="50" rx="9" fill="#fabd2f" fill-opacity="0.22" stroke="#fabd2f" stroke-width="2"/>
+<text x="259.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">O</text>
+<rect x="292" y="338" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="317.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">#</text>
+<rect x="350" y="338" width="50" height="50" rx="9" fill="#fe8019" stroke="#ebdbb2" stroke-width="3"/>
+<text x="375.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">E</text>
+<rect x="408" y="338" width="50" height="50" rx="9" fill="#fe8019" stroke="#ebdbb2" stroke-width="3"/>
+<text x="433.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">U</text>
+<rect x="60" y="338" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="85.0" y="371" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">MOD</text>
+<text x="60" y="198" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">left hand</text>
+<text x="350" y="198" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">right hand</text>
+<text x="472" y="369" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">thumbs</text>
+<text x="60" y="428" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#a89984">Bright keys: <tspan font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" fill="#ebdbb2">SKWHEUFPL</tspan> = { (no A or O: attached to both neighbours, right for code)</text>
+<text x="690" y="208" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="21" font-weight="700"><tspan fill="#8ec07c">SKWH</tspan><tspan fill="#928374"> + </tspan><tspan fill="#fabd2f">A / O</tspan><tspan fill="#928374"> + </tspan><tspan fill="#d3869b">*</tspan><tspan fill="#928374"> + </tspan><tspan fill="#fe8019">E / U</tspan><tspan fill="#928374"> + </tspan><tspan fill="#83a598">pattern</tspan><tspan fill="#928374"> + </tspan><tspan fill="#b8bb26">T / S</tspan></text>
+<rect x="690" y="235" width="16" height="16" rx="4" fill="#8ec07c"/>
+<text x="718" y="248" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">SKWH: always the starter (either S key)</text>
+<rect x="690" y="264" width="16" height="16" rx="4" fill="#fabd2f"/>
+<text x="718" y="277" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">A = space on the left, O = space on the right</text>
+<rect x="690" y="293" width="16" height="16" rx="4" fill="#d3869b"/>
+<text x="718" y="306" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">* = capitalise the next word</text>
+<rect x="690" y="322" width="16" height="16" rx="4" fill="#fe8019"/>
+<text x="718" y="335" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">E, U, EU = 2nd, 3rd, 4th symbol of the row</text>
+<rect x="690" y="351" width="16" height="16" rx="4" fill="#83a598"/>
+<text x="718" y="364" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">F R P B L G pick the symbol (right hand)</text>
+<rect x="690" y="380" width="16" height="16" rx="4" fill="#b8bb26"/>
+<text x="718" y="393" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">S = repeat once more, T = repeat twice more</text>
+<text x="1140" y="248" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#fabd2f">Examples</text>
+<text x="1140" y="278" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWHEUFPL</text>
+<text x="1330" y="278" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="278" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">{</text>
+<text x="1140" y="307" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWHEURBG</text>
+<text x="1330" y="307" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="307" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">}</text>
+<text x="1140" y="336" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWH-PB</text>
+<text x="1330" y="336" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="336" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">|</text>
+<text x="1140" y="365" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWH-RP</text>
+<text x="1330" y="365" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="365" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">/</text>
+<text x="1140" y="394" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWH-FB</text>
+<text x="1330" y="394" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="394" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">\</text>
+<text x="1140" y="423" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SKWHAO-PB</text>
+<text x="1330" y="423" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="423" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">  |  (spaces both sides)</text>
+<rect x="30" y="470" width="1640" height="330" rx="14" fill="#32302f" stroke="#504945" stroke-width="2"/>
+<circle cx="68" cy="508" r="17" fill="#fabd2f"/>
+<text x="68" y="515" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#282828">2</text>
+<text x="96" y="516" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#ebdbb2">Phrasing (Jeff&#x27;s)</text>
+<text x="1640" y="515" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" fill="#928374">docs/cheatsheets/JEFF-PHRASING-CHEATSHEET.md</text>
+<rect x="60" y="560" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="85.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="118" y="560" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="143.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">T</text>
+<rect x="176" y="560" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="201.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">P</text>
+<rect x="234" y="560" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="259.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">H</text>
+<rect x="292" y="560" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="560" width="50" height="50" rx="9" fill="#fe8019" fill-opacity="0.22" stroke="#fe8019" stroke-width="2"/>
+<text x="375.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">F</text>
+<rect x="408" y="560" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="433.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">P</text>
+<rect x="466" y="560" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="491.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">L</text>
+<rect x="524" y="560" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="549.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">T</text>
+<rect x="582" y="560" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="607.0" y="593" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">D</text>
+<rect x="60" y="618" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="85.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">S</text>
+<rect x="118" y="618" width="50" height="50" rx="9" fill="#8ec07c" fill-opacity="0.22" stroke="#8ec07c" stroke-width="2"/>
+<text x="143.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">K</text>
+<rect x="176" y="618" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="201.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">W</text>
+<rect x="234" y="618" width="50" height="50" rx="9" fill="#8ec07c" stroke="#ebdbb2" stroke-width="3"/>
+<text x="259.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">R</text>
+<rect x="292" y="618" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="618" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="375.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">R</text>
+<rect x="408" y="618" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="433.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">B</text>
+<rect x="466" y="618" width="50" height="50" rx="9" fill="#83a598" stroke="#ebdbb2" stroke-width="3"/>
+<text x="491.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">G</text>
+<rect x="524" y="618" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="549.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="582" y="618" width="50" height="50" rx="9" fill="#83a598" fill-opacity="0.22" stroke="#83a598" stroke-width="2"/>
+<text x="607.0" y="651" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">Z</text>
+<rect x="176" y="688" width="50" height="50" rx="9" fill="#fabd2f" stroke="#ebdbb2" stroke-width="3"/>
+<text x="201.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">A</text>
+<rect x="234" y="688" width="50" height="50" rx="9" fill="#fabd2f" stroke="#ebdbb2" stroke-width="3"/>
+<text x="259.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">O</text>
+<rect x="292" y="688" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="317.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">#</text>
+<rect x="350" y="688" width="50" height="50" rx="9" fill="#fe8019" fill-opacity="0.22" stroke="#fe8019" stroke-width="2"/>
+<text x="375.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">E</text>
+<rect x="408" y="688" width="50" height="50" rx="9" fill="#fe8019" fill-opacity="0.22" stroke="#fe8019" stroke-width="2"/>
+<text x="433.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">U</text>
+<rect x="60" y="688" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="85.0" y="721" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">MOD</text>
+<text x="60" y="548" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">left hand</text>
+<text x="350" y="548" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">right hand</text>
+<text x="472" y="719" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">thumbs</text>
+<text x="60" y="778" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#a89984">Bright keys: <tspan font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" fill="#ebdbb2">SWRAOG</tspan> = S W R (I) + A O (will) + G (go)</text>
+<text x="690" y="558" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="21" font-weight="700"><tspan fill="#8ec07c">starter</tspan><tspan fill="#928374"> + </tspan><tspan fill="#fabd2f">A / O</tspan><tspan fill="#928374"> + </tspan><tspan fill="#d3869b">*</tspan><tspan fill="#928374"> + </tspan><tspan fill="#fe8019">E / U / F</tspan><tspan fill="#928374"> + </tspan><tspan fill="#83a598">verb ender</tspan></text>
+<rect x="690" y="585" width="16" height="16" rx="4" fill="#8ec07c"/>
+<text x="718" y="598" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">starter: SWR I, KPWR you, KWHR he, KPWH it ...</text>
+<rect x="690" y="614" width="16" height="16" rx="4" fill="#fabd2f"/>
+<text x="718" y="627" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">A can, O shall, AO will</text>
+<rect x="690" y="643" width="16" height="16" rx="4" fill="#d3869b"/>
+<text x="718" y="656" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">* = negative (don&#x27;t, can&#x27;t, won&#x27;t)</text>
+<rect x="690" y="672" width="16" height="16" rx="4" fill="#fe8019"/>
+<text x="718" y="685" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">E be, F have, U question, EU still, EUF never</text>
+<rect x="690" y="701" width="16" height="16" rx="4" fill="#83a598"/>
+<text x="718" y="714" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">ender: the verb; D = past, T = extra word</text>
+<text x="1140" y="598" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#fabd2f">Examples</text>
+<text x="1140" y="628" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SWRAOG</text>
+<text x="1330" y="628" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="628" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">I will go</text>
+<text x="1140" y="657" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SWR-GD</text>
+<text x="1330" y="657" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="657" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">I went</text>
+<text x="1140" y="686" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SWR*G</text>
+<text x="1330" y="686" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="686" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">I don&#x27;t go</text>
+<text x="1140" y="715" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SWREG</text>
+<text x="1330" y="715" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="715" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">I am going</text>
+<text x="1140" y="744" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SWR-FG</text>
+<text x="1330" y="744" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="744" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">I have gone</text>
+<text x="1140" y="773" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">STPAEG</text>
+<text x="1330" y="773" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="773" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">if he goes</text>
+<rect x="30" y="820" width="1640" height="330" rx="14" fill="#32302f" stroke="#504945" stroke-width="2"/>
+<circle cx="68" cy="858" r="17" fill="#fabd2f"/>
+<text x="68" y="865" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#282828">3</text>
+<text x="96" y="866" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#ebdbb2">Modifiers (Emily&#x27;s)</text>
+<text x="1640" y="865" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" fill="#928374">docs/cheatsheets/EMILY-MODIFIERS-CHEATSHEET.md</text>
+<rect x="60" y="910" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="85.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="118" y="910" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="143.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">T</text>
+<rect x="176" y="910" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="201.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">P</text>
+<rect x="234" y="910" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="259.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">H</text>
+<rect x="292" y="910" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="910" width="50" height="50" rx="9" fill="#fb4934" stroke="#ebdbb2" stroke-width="3"/>
+<text x="375.0" y="937" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">F</text>
+<text x="375.0" y="953" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="11" fill="#282828">Ctrl</text>
+<rect x="408" y="910" width="50" height="50" rx="9" fill="#fb4934" fill-opacity="0.22" stroke="#fb4934" stroke-width="2"/>
+<text x="433.0" y="937" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">P</text>
+<text x="433.0" y="953" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="11" fill="#ebdbb2">Super</text>
+<rect x="466" y="910" width="50" height="50" rx="9" fill="#a89984" stroke="#ebdbb2" stroke-width="3"/>
+<text x="491.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">L</text>
+<rect x="524" y="910" width="50" height="50" rx="9" fill="#a89984" stroke="#ebdbb2" stroke-width="3"/>
+<text x="549.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">T</text>
+<rect x="582" y="910" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="607.0" y="943" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">D</text>
+<rect x="60" y="968" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="85.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">S</text>
+<rect x="118" y="968" width="50" height="50" rx="9" fill="#b8bb26" stroke="#ebdbb2" stroke-width="3"/>
+<text x="143.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">K</text>
+<rect x="176" y="968" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="201.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">W</text>
+<rect x="234" y="968" width="50" height="50" rx="9" fill="#b8bb26" stroke="#ebdbb2" stroke-width="3"/>
+<text x="259.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">R</text>
+<rect x="292" y="968" width="50" height="50" rx="9" fill="#d3869b" fill-opacity="0.22" stroke="#d3869b" stroke-width="2"/>
+<text x="317.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">*</text>
+<rect x="350" y="968" width="50" height="50" rx="9" fill="#fb4934" fill-opacity="0.22" stroke="#fb4934" stroke-width="2"/>
+<text x="375.0" y="995" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">R</text>
+<text x="375.0" y="1011" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="11" fill="#ebdbb2">Shift</text>
+<rect x="408" y="968" width="50" height="50" rx="9" fill="#fb4934" fill-opacity="0.22" stroke="#fb4934" stroke-width="2"/>
+<text x="433.0" y="995" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">B</text>
+<text x="433.0" y="1011" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="11" fill="#ebdbb2">Alt</text>
+<rect x="466" y="968" width="50" height="50" rx="9" fill="#a89984" stroke="#ebdbb2" stroke-width="3"/>
+<text x="491.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">G</text>
+<rect x="524" y="968" width="50" height="50" rx="9" fill="#a89984" stroke="#ebdbb2" stroke-width="3"/>
+<text x="549.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#282828">S</text>
+<rect x="582" y="968" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="607.0" y="1001" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">Z</text>
+<rect x="176" y="1038" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="201.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">A</text>
+<rect x="234" y="1038" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="259.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">O</text>
+<rect x="292" y="1038" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="317.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">#</text>
+<rect x="350" y="1038" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="375.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">E</text>
+<rect x="408" y="1038" width="50" height="50" rx="9" fill="#b8bb26" fill-opacity="0.22" stroke="#b8bb26" stroke-width="2"/>
+<text x="433.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#ebdbb2">U</text>
+<rect x="60" y="1038" width="50" height="50" rx="9" fill="#3c3836" stroke="#504945" stroke-width="2"/>
+<text x="85.0" y="1071" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#a89984">MOD</text>
+<text x="60" y="898" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">left hand</text>
+<text x="350" y="898" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">right hand</text>
+<text x="472" y="1069" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">thumbs</text>
+<text x="60" y="1128" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#a89984">Bright keys: <tspan font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" fill="#ebdbb2">KR-FLGTS</tspan> = K R (c) + F (Ctrl) + L G T S = Ctrl+C</text>
+<text x="690" y="908" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="21" font-weight="700"><tspan fill="#b8bb26">key</tspan><tspan fill="#928374"> + </tspan><tspan fill="#d3869b">*</tspan><tspan fill="#928374"> + </tspan><tspan fill="#fb4934">F R P B</tspan><tspan fill="#928374"> + </tspan><tspan fill="#a89984">LGTS</tspan></text>
+<rect x="690" y="935" width="16" height="16" rx="4" fill="#b8bb26"/>
+<text x="718" y="948" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">key: a letter, digit or F-key from the left hand</text>
+<rect x="690" y="964" width="16" height="16" rx="4" fill="#d3869b"/>
+<text x="718" y="977" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">* = symbol, arrow or editing key instead</text>
+<rect x="690" y="993" width="16" height="16" rx="4" fill="#fb4934"/>
+<text x="718" y="1006" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">F Ctrl, R Shift, P Super, B Alt (any mix)</text>
+<rect x="690" y="1022" width="16" height="16" rx="4" fill="#a89984"/>
+<text x="718" y="1035" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" fill="#ebdbb2">L G T S: always pressed, ends every stroke</text>
+<text x="1140" y="948" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#fabd2f">Examples</text>
+<text x="1140" y="978" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">KR-FLGTS</text>
+<text x="1330" y="978" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="978" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Ctrl+C</text>
+<text x="1140" y="1007" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">SR-FLGTS</text>
+<text x="1330" y="1007" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="1007" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Ctrl+V</text>
+<text x="1140" y="1036" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">KR-FRLGTS</text>
+<text x="1330" y="1036" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="1036" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Ctrl+Shift+C</text>
+<text x="1140" y="1065" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">WAOFLGTS</text>
+<text x="1330" y="1065" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="1065" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Ctrl+2</text>
+<text x="1140" y="1094" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">TPRAOBLGTS</text>
+<text x="1330" y="1094" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="1094" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Alt+F1</text>
+<text x="1140" y="1123" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#ebdbb2">TR*FLGTS</text>
+<text x="1330" y="1123" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#928374">&#8594;</text>
+<text x="1355" y="1123" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#8ec07c">Ctrl+Tab</text>
+<text x="40" y="1186" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="13" fill="#928374">Strokes and results checked against jeff-phrasing.py, emily-symbols.py and emily-modifiers.py (2026-12-05). Full tables: docs/cheatsheets/.</text>
+</svg>

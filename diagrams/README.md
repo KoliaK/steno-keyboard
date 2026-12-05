@@ -28,6 +28,13 @@ Every diagram and generator script of the project lives here, one folder per top
 | `spacing-test-sheet.svg` | The same test at 1:1 on A4 (print at 100%) |
 | `layout-pieces-sheet.svg` | 1:1 A4 cut-out pieces (16 mm pitch, outdated since the 21 mm layout) to arrange the layout |
 
+## `cheatsheets/` — steno cheat sheet diagram
+
+| File | What it is |
+|---|---|
+| `stroke-anatomy.svg` | Dark (Gruvbox) diagram, 1700 x 1206: how a stroke is built in the three cheat sheets (`docs/cheatsheets/`), drawn on the 26-key layout. Key colour = role (starter, `A`/`O`, `*`, `E`/`U`, pattern or ender, modifiers); bright keys with a light outline = the keys pressed in the example; six verified examples per dictionary |
+| `make_stroke_anatomy.py` | Generates it (`python make_stroke_anatomy.py <output folder>`); strokes and results were checked against the Python dictionaries on 2026-12-05 |
+
 ## `outdated/` — superseded, kept for history
 
 | File | What it is |

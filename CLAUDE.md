@@ -48,6 +48,7 @@ firmware/                  steno25/ (QMK source), build_steno25.yml, compiled-ba
 diagrams/                  README.md lists every diagram
   plate/                   final-layout map, measures tables, generator script
   wiring/                  wiring overview, soldering, heat-shrink, generator script
+  cheatsheets/             stroke-anatomy diagram for the steno cheat sheets (dark theme), generator script
   cardboard-test/          spacing test and 1:1 print sheets
   outdated/                superseded plate templates, the 16 mm layout and the tilted 21 mm layout (kept for history)
 reference_files/           owner inputs: photos, layout images, keymaps.md, project-plan.md
@@ -103,6 +104,13 @@ debugging/                 local screenshots, not tracked
 | `diagrams/cardboard-test/spacing-test-explained.svg` | Enlarged diagram of the cardboard spacing test: three columns, 19 mm apart, each with two 14 mm holes at 17, 18 and 19 mm row pitch |
 | `diagrams/cardboard-test/spacing-test-sheet.svg` | The same test at 1:1 on A4, to print at 100% and glue onto the cardboard (3 mm corrugated, owner's measure); scale bar of 50 mm to check the print |
 | `diagrams/cardboard-test/layout-pieces-sheet.svg` | 1:1 A4 print (16 mm pitch) of cut-out pieces (left 4 x 2, right 5 x 2, stacked `*` pair, 5 single thumb keys) to arrange in the tray and settle the layout before the plate is redrawn |
+
+### Diagrams: cheat sheets (`diagrams/cheatsheets/`)
+
+| File | Role |
+|---|---|
+| `diagrams/cheatsheets/stroke-anatomy.svg` | Dark Gruvbox diagram (2026-12-05): how a stroke is built in the Symbols, Jeff phrasing and Emily modifiers sheets, drawn on the 26-key layout, key colour = role, pressed keys of one example outlined, six verified examples each |
+| `diagrams/cheatsheets/make_stroke_anatomy.py` | Generates it (`python make_stroke_anatomy.py <output folder>`) |
 
 ### Diagrams: outdated (`diagrams/outdated/`)
 
@@ -245,6 +253,7 @@ Details and dated decisions are in `docs/PLAN-REVIEW.md`; the task list is in
 
 - New diagrams and generator scripts go in `diagrams/<topic>/` (plate, wiring, cardboard-test); list them in
   `diagrams/README.md` and in the file table above. Superseded ones move to `diagrams/outdated/`.
+- Diagram theme (owner, 2026-12-05): new diagrams use a dark theme in the Gruvbox dark palette, never a light one. Background `#282828`, panels `#32302f`, borders `#504945`, text `#ebdbb2`, muted text `#a89984` / `#928374`; accents red `#fb4934`, green `#b8bb26`, yellow `#fabd2f`, blue `#83a598`, purple `#d3869b`, aqua `#8ec07c`, orange `#fe8019`. Keep text contrast high and let colour carry meaning (one colour per role, with a legend). Reference: `diagrams/cheatsheets/make_stroke_anatomy.py` (its colour constants). Existing light diagrams stay as they are unless the owner asks to redo them.
 - Treat `reference_files/` as user inputs. Do not edit them unless asked;
   propose changes or put them in a new file.
 - Online shop listings return HTTP 403 to automated fetches. Ask the user to paste
