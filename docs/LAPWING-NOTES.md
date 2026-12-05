@@ -78,6 +78,20 @@ because `{^y}` is not a fingerspelled letter (this caused a space before `z` in 
 (owner's pasted explanation, source not checked): `KWH` is the y sound so that `KWR` stays free as the silent
 linker for vowel-initial syllables and suffixes.
 
+## The Python dictionaries and the movement modal (2026-12-05)
+
+Read from the files in the Plover config folder; sample strokes were run through the real `lookup` functions. Priority order (Lapwing `DEFAULT_DICTIONARIES`): `user.json`, `jeff-phrasing.py`, `abby-left-hand-modifiers.py`, `emily-modifiers.py`, `emily-symbols.py`, `lapwing-movement.modal`, `lapwing-commands.json`, `lapwing-numbers.json`, `lapwing-uk-additions.json`, `lapwing-proper-nouns.json`, `lapwing-base.json`. Symbols are in `docs/cheatsheets/SYMBOLS-CHEATSHEET.md`.
+
+| File | What it does | Examples (checked) |
+|---|---|---|
+| `jeff-phrasing.py` | Builds whole phrases in one stroke: starter (pronoun) + middle (`A` can, `AO` will, `O` shall, `*` negative) + structure (`E` be, `F` have, `EU` still) + ender (right hand, verb; `D` = past) | `SWR-G` I go, `SWR-GD` I went, `SWR*G` I don't go, `SWRAOG` I will go, `SWRAGT` I can go to, `SWREG` I am going, `STHR-B` there is, `SKWHR-G` she goes |
+| `abby-left-hand-modifiers.py` | Shortcuts with the left hand only, two strokes: first stroke = modifiers, second = key (letters, digits, F-keys, arrows, Enter, Tab, Esc...) | `KHR/KR` Ctrl+C, `KHR/SP` Ctrl+Space, `SKHR/KR` Ctrl+Shift+C, `KHR/PA` Ctrl+Up |
+| `emily-modifiers.py` | Shortcuts in one stroke: left hand = key, right-hand `F` Ctrl / `R` Shift / `B` Alt / `P` Super, always ending in `LGTS`. Letters, digits (`AO` + binary on the bottom row), `*` + pattern for symbols and arrows | `KR-FLGTS` Ctrl+C, `KR-FRLGTS` Ctrl+Shift+C, `A-BLGTS` Alt+A, `WAOFLGTS` Ctrl+2, `HR-FLGTS` Ctrl+L |
+
+Abby's first strokes alone (`KHR`, `TKPWHR`...) output nothing (`{#}`). Checked all 1648 outlines Abby defines against the JSON dictionaries: 3 entries are shadowed in the enabled set: `SH` (shh), `SKHR` (circle), `SH/WA` (schwa). Abby also covers `KHR` (consider) and `THRA` (that), but those words exist only in `main.json`, which is not enabled, so they were never typeable (an earlier note said `main.json` was loaded; that came from old log lines and was wrong). Abby was unticked on 2026-12-05 (owner): `SH`, `SKHR`, `SH/WA` now give their words. `emily-modifiers.py` gives the same shortcuts in one stroke.
+
+`lapwing-movement.modal` is a modal dictionary (plugin `plover_modal_dictionary`). An `entry` stroke starting with `STPH` (or `#TPH`) turns the mode on and does the first move; while on, the `dict` strokes are the same moves without the `STPH`, and any stroke not in `dict` turns the mode off (`exit_on_mismatch`) and is translated normally. So `STPH-R` then `-R` `-R` moves left three times, and the next word stroke ends the mode. `*` on the right hand adds Shift (selection): `STPH*R` then `*R` selects leftwards. Other moves: `-P` Up, `-B` Down, `-G` Right, `-RB` word left, `-BG` word right, `-FR` Home, `-LG` End, `-FPL` Ctrl+Home, `-RBG` Ctrl+End, `-RPG` / `-FBL` Page Up / Down; add `T` (x3) or `S` (x2) to repeat in one stroke (`STPH-RT` = left x3). The mode needs `modal_update` turned on under Configure, Plugins. Whether it is turned on here is unchecked.
+
 ## Not checked
 
 The dictionaries are the plugin's own; no personal dictionary is involved. `reference_files/keymaps.md` still shows
