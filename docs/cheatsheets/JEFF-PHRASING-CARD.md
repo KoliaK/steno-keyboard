@@ -11,10 +11,12 @@ Stroke = `starter` + `middle` + `structure` + `ender`. Plain statement, no vowel
 | `SWR-G` | I go |
 | `KPWR-G` | you go |
 | `KWHR-G` | he goes |
+| `SKWHR-G` | she goes |
+| `KPWH-G` | it goes |
 | `TWR-G` | we go |
 | `TWH-G` | they go |
 
-Starters: `SWR` I, `KPWR` you, `KWHR` he, `TWR` we, `TWH` they. Ender: `-G` go.
+Starters: `SWR` I, `KPWR` you, `KWHR` he, `SKWHR` she, `KPWH` it, `TWR` we, `TWH` they. Ender: `-G` go.
 
 ## Rung 2: more verbs (same starters)
 

@@ -45,14 +45,22 @@
 <text x="142" y="350" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">KWHR</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
 <text x="292" y="350" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">he goes</text>
 <rect x="54" y="361" width="74" height="26" rx="13" fill="#8ec07c" fill-opacity="0.2" stroke="#8ec07c" stroke-width="1.5"/>
-<text x="91.0" y="379" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">we</text>
-<text x="142" y="382" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">TWR</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
-<text x="292" y="382" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">we go</text>
+<text x="91.0" y="379" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">she</text>
+<text x="142" y="382" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">SKWHR</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
+<text x="292" y="382" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">she goes</text>
 <rect x="54" y="393" width="74" height="26" rx="13" fill="#8ec07c" fill-opacity="0.2" stroke="#8ec07c" stroke-width="1.5"/>
-<text x="91.0" y="411" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">they</text>
-<text x="142" y="414" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">TWH</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
-<text x="292" y="414" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">they go</text>
-<text x="54" y="543" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#a89984">Goal: I go, you go, we go, they go,</text>
+<text x="91.0" y="411" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">it</text>
+<text x="142" y="414" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">KPWH</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
+<text x="292" y="414" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">it goes</text>
+<rect x="54" y="425" width="74" height="26" rx="13" fill="#8ec07c" fill-opacity="0.2" stroke="#8ec07c" stroke-width="1.5"/>
+<text x="91.0" y="443" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">we</text>
+<text x="142" y="446" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">TWR</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
+<text x="292" y="446" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">we go</text>
+<rect x="54" y="457" width="74" height="26" rx="13" fill="#8ec07c" fill-opacity="0.2" stroke="#8ec07c" stroke-width="1.5"/>
+<text x="91.0" y="475" text-anchor="middle" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#ebdbb2">they</text>
+<text x="142" y="478" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700"><tspan fill="#8ec07c">TWH</tspan><tspan fill="#928374">-</tspan><tspan fill="#fabd2f">G</tspan></text>
+<text x="292" y="478" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="21" fill="#ebdbb2">they go</text>
+<text x="54" y="543" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#a89984">Goal: I go, he goes, it goes, we go,</text>
 <text x="54" y="565" font-family="'Segoe UI', 'DejaVu Sans', Arial, sans-serif" font-size="16" fill="#a89984">without looking at the card.</text>
 <rect x="511" y="165" width="461" height="430" rx="14" fill="#32302f" stroke="#504945" stroke-width="2"/>
 <circle cx="549" cy="203" r="17" fill="#ebdbb2"/>

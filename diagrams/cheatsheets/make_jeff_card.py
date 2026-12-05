@@ -31,6 +31,7 @@ W, H = 1485, 1050  # 5 units per mm: A4 landscape, 297 x 210 mm
 # The ender is written without its hyphen; the hyphen is added when the stroke has no middle or structure keys.
 R1 = [(w, C_START, (s, "", "", "G"), r) for w, s, r in
       [("I", "SWR", "I go"), ("you", "KPWR", "you go"), ("he", "KWHR", "he goes"),
+       ("she", "SKWHR", "she goes"), ("it", "KPWH", "it goes"),
        ("we", "TWR", "we go"), ("they", "TWH", "they go")]]
 R2 = [(v, C_END, ("SWR", "", "", e), r) for v, e, r in
       [("be", "B", "I am"), ("have", "T", "I have"), ("do", "RP", "I do"), ("come", "BG", "I come"),
@@ -156,7 +157,7 @@ def build():
     xs = [30 + i * (pw + 20) for i in range(3)]
     s += panel(xs[0], y1, pw, h1, 1, "Who + go", "Starter (left hand) + ender -G.")
     s += rows(xs[0] + 24, y1 + 100, R1, 74, 150)
-    s.append(f'<text x="{xs[0]+24}" y="{y1+h1-52}" font-family="{SANS}" font-size="16" fill="{FG4}">Goal: I go, you go, we go, they go,</text>')
+    s.append(f'<text x="{xs[0]+24}" y="{y1+h1-52}" font-family="{SANS}" font-size="16" fill="{FG4}">Goal: I go, he goes, it goes, we go,</text>')
     s.append(f'<text x="{xs[0]+24}" y="{y1+h1-30}" font-family="{SANS}" font-size="16" fill="{FG4}">without looking at the card.</text>')
     s += panel(xs[1], y1, pw, h1, 2, "More verbs", "Same starters. The ender is the verb's consonants.")
     s += rows(xs[1] + 24, y1 + 100, R2, 88, 138)
