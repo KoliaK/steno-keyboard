@@ -1,6 +1,6 @@
 # Keymaps (steno25, 26 keys)
 
-Source: `firmware/steno25/keymaps/default/keymap.c`. Written 2026-11-27.
+Source: `firmware/steno25/keymaps/default/keymap.c`. Written 2026-11-27, updated 2026-12-04 (Lapwing `S2` change and desk layer rework; flashed and working, owner).
 Keys are shown in reading order; physically each hand is tilted and the two `*` keys are stacked in the middle.
 The 26th key, between the two left rows at their outer end, is called **MOD**.
 
@@ -17,14 +17,16 @@ The 26th key, between the two left rows at their outer end, is called **MOD**.
 
 MOD does not send anything on this layer: holding it switches to layer 1.
 
+Both left `S` keys send `S2` (since 2026-12-04). Lapwing reads `S1` as `#`, so this keeps the thumb `#` as the only `#`; see `docs/LAPWING-NOTES.md`.
+
 ## Layer 1: desk (hold MOD)
 
 ```text
           S      T      P      H       *        F      P      L      T      D
-         Esc    Tab   Paste   Copy   Bksp    Ctrl+A   Up   Ctrl+Bksp PgUp   Del
+         Esc   Shift  Copy   Paste  Bksp    Ctrl+A   Up   Ctrl+S   PgUp   Del
 
  MOD      S      K      W      R       *        R      B      G      S      Z
- (hold) Alt+Tab Alt   Ctrl   Shift  Enter    Left   Down   Right  PgDn   BOOT*
+ (hold)  Win   Ctrl   Alt    Tab    Enter    Left   Down   Right  PgDn   BOOT*
 
                          A      O      #      E      U
                         Cut   Space  BOOT*   Undo   Redo
@@ -39,18 +41,18 @@ Keys with no job on this layer send nothing, so no steno stroke can fire while M
 | Key (layer 1) | Sends |
 | --- | --- |
 | Left `S` (top row) | Esc |
-| Left `T` | Tab |
-| Left `P` | Ctrl+V (paste) |
-| Left `H` | Ctrl+C (copy) |
-| Left `S` (second row, outer) | Alt+Tab |
-| Left `K` | Alt |
-| Left `W` | Ctrl |
-| Left `R` | Shift |
+| Left `T` | Shift |
+| Left `P` | Ctrl+C (copy) |
+| Left `H` | Ctrl+V (paste) |
+| Left `S` (second row, outer) | Win |
+| Left `K` | Ctrl |
+| Left `W` | Alt |
+| Left `R` | Tab |
 | Top `*` | Backspace |
 | Bottom `*` | Enter |
 | Right `F` | Ctrl+A |
 | Right `P` | Up |
-| Right `L` | Ctrl+Backspace |
+| Right `L` | Ctrl+S (save) |
 | Right `T` | Page Up |
 | Right `D` | Delete |
 | Right `R` `B` `G` | Left, Down, Right |
@@ -61,6 +63,6 @@ Keys with no job on this layer send nothing, so no steno stroke can fire while M
 | Thumb `U` | Ctrl+Y (redo) |
 | `#` + `Z` | Bootloader (with MOD held) |
 
-Draft until tested on the real board. Whether the steno build sends ordinary keys while Plover is running is unverified.
+Alt+Tab is the chord `W` + `R` (a one-key Alt+Tab closes the switcher at once). The firmware with this layout was flashed on 2026-12-04 and works (owner). Whether the steno build sends ordinary keys while Plover is running is unverified.
 
 To change a key, edit `keymap.c`, copy the files into the `qmk_firmware` fork, push, and run the `Build steno25 firmware` workflow (see `docs/SOFTWARE-PLAN.md`).

@@ -49,6 +49,16 @@ so `*#` after the plain stroke gives them: `T*S` is `it's`, `T*L` is `it'll`, `T
 briefs: `n't` words use `-PBT` (`KAPBT` can't, `S-PBT` isn't, `TKEUPBT` didn't, `WOEPBT` won't, `TKOEPBT` don't),
 and `AOEUPL` is `I'm`, `AOEUF` is `I've`, `AOEUL` is `I'll`. To find one, search the word in the Dictionaries lookup.
 
+## Capitalization of the last word
+
+| Stroke | Effect |
+|---|---|
+| `KA*PD` | capitalize the last word (`player` to `Player`); tested (owner, 2026-12-04) |
+| `KPA*D` | the same, with Plover's built-in `{*-\|}` |
+| `HRO*ERD` | uncapitalize the last word |
+| `KPA*LD` | uppercase the last word; not tested, read from the entry (`upper_first_word`) |
+| `KPA` | capitalize the next word, stroked before it |
+
 ## Fingerspelling
 
 | Output | Stroke |
