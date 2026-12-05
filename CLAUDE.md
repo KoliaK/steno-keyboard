@@ -63,6 +63,7 @@ debugging/                 local screenshots, not tracked
 | `docs/PLAN-REVIEW.md` | Review of the plan, parts list and references, with dated decisions |
 | `docs/SOLDERING-GUIDE.md` | Best solder type, flux types and suggested soldering materials for future projects (2026-12-01) |
 | `docs/LAPWING-NOTES.md` | Lapwing in Plover (2026-12-04): the `S1` key map and the `STN_S2` decision, `#` and `#*` strokes, fingerspelling strokes, `KWR` as a linker |
+| `docs/JAVELIN-NOTES.md` | Javelin (2026-12-05, from reading its source, nothing run on the board): how it works, how its console starts (`start_javelin_console`), built-in `suggestion` and `paper_tape` events, idea for a suggestion window, open items for a future Javelin + Lapwing flash |
 
 ### Firmware (`firmware/`)
 

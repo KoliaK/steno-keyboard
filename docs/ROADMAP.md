@@ -107,7 +107,7 @@ Open issues behind Phase 0 are explained in `docs/PLAN-REVIEW.md`. Tick boxes as
 - [x] Test all 25 keys, including both `S` and both `*` (owner, 2026-11-30: build finished, works)
 - [x] Set Plover to Gemini PR on the new COM port (`COM10`, Configure, Machine, Options) and see strokes from a wire-touch test (owner, 2026-11-24)
 - [x] Test chording with real switches after wiring (owner, 2026-11-30: build finished, works)
-- [ ] Optional later: look at Javelin for standalone use (check its board list first)
+- [ ] Optional later: look at Javelin for standalone use (check its board list first; notes and open items in `docs/JAVELIN-NOTES.md`)
 
 ## Phase 7. Final assembly and polish
 
