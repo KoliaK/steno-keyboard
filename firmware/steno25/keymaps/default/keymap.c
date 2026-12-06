@@ -15,13 +15,40 @@ enum layers { STENO, DESK };
 
 // Bootloader chord: hold MOD, then press # and Z together. Each of the two keys only sets a flag;
 // reset_keyboard() runs when both are down, so a single slip cannot reset the board.
-enum custom_keycodes { BOOT_KEY1 = QK_USER, BOOT_KEY2 };
+// VS_OPEN is a macro for VS Code's "Open Folder": it sends Ctrl+K then Ctrl+O (Ctrl stays held for both keys).
+// VS_PREVIEW sends Ctrl+K, then V without Ctrl (VS Code: open Markdown preview).
+enum custom_keycodes { BOOT_KEY1 = QK_USER, BOOT_KEY2, VS_OPEN, VS_PREVIEW };
 
 static bool boot_key1_down = false;
 static bool boot_key2_down = false;
+static bool shift_del_active = false;
 
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
+        case VS_PREVIEW:
+            if (record->event.pressed) {
+                SEND_STRING(SS_LCTL("k") "v");
+            }
+            return false;
+        // Shift + Backspace sends Shift + Delete (Shift stays held). Backspace alone is unchanged.
+        case KC_BSPC:
+            if (record->event.pressed) {
+                if (get_mods() & MOD_MASK_SHIFT) {
+                    shift_del_active = true;
+                    register_code(KC_DEL);
+                    return false;
+                }
+            } else if (shift_del_active) {
+                shift_del_active = false;
+                unregister_code(KC_DEL);
+                return false;
+            }
+            return true;
+        case VS_OPEN:
+            if (record->event.pressed) {
+                SEND_STRING(SS_LCTL("ko"));
+            }
+            return false;
         case BOOT_KEY1:
             boot_key1_down = record->event.pressed;
             break;
@@ -48,13 +75,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // DESK layer, DRAFT (owner chose the set on 2026-11-27): hold MOD for ordinary keys. KC_NO keeps the steno
     // keys silent while MOD is held. Bootloader: MOD + # + Z (see above).
     //   left hand:  S Esc | T Shift | P copy | H paste | S(outer, second row) Win | K Ctrl | W Alt | R Tab
-    //   thumbs:     A cut | O Space | # (boot chord) | E undo | U redo
-    //   stars:      top Backspace, bottom Enter
-    //   right hand: F Ctrl+A, P Up, L Ctrl+S, T PageUp, D Delete | R Left, B Down, G Right, S PageDown | Z (boot chord)
+    //   thumbs:     A cut | O Ctrl+F (find) | # (boot chord) | E undo | U redo
+    //   stars:      top Backspace (Shift + Backspace = Shift + Delete), bottom Enter
+    //   right hand: F Ctrl+A, P Up, L Ctrl+S, T Ctrl+J (VS Code terminal), D VS_PREVIEW (Ctrl+K, V) | R Left, B Down, G Right, S VS_OPEN (Ctrl+K Ctrl+O) | Z (boot chord)
     [DESK] = LAYOUT(
         KC_TRNS,
-        KC_ESC,  KC_LSFT, LCTL(KC_C), LCTL(KC_V), KC_BSPC, LCTL(KC_A), KC_UP,   LCTL(KC_S),    KC_PGUP, KC_DEL,
-        KC_LGUI,      KC_LCTL, KC_LALT,   KC_TAB,     KC_ENT,  KC_LEFT, KC_DOWN, KC_RGHT, KC_PGDN, BOOT_KEY2,
-                          LCTL(KC_X), KC_SPC, BOOT_KEY1, LCTL(KC_Z), LCTL(KC_Y)
+        KC_ESC,  KC_LSFT, LCTL(KC_C), LCTL(KC_V), KC_BSPC, LCTL(KC_A), KC_UP,   LCTL(KC_S),    LCTL(KC_J), VS_PREVIEW,
+        KC_LGUI,      KC_LCTL, KC_LALT,   KC_TAB,     KC_ENT,  KC_LEFT, KC_DOWN, KC_RGHT, VS_OPEN, BOOT_KEY2,
+                          LCTL(KC_X), LCTL(KC_F), BOOT_KEY1, LCTL(KC_Z), LCTL(KC_Y)
     ),
 };

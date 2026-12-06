@@ -23,13 +23,13 @@ Both left `S` keys send `S2` (since 2026-12-04). Lapwing reads `S1` as `#`, so t
 
 ```text
           S      T      P      H       *        F      P      L      T      D
-         Esc   Shift  Copy   Paste  Bksp    Ctrl+A   Up   Ctrl+S   PgUp   Del
+         Esc   Shift  Copy   Paste  Bksp    Ctrl+A   Up   Ctrl+S  Ctrl+J  PrevMD
 
  MOD      S      K      W      R       *        R      B      G      S      Z
- (hold)  Win   Ctrl   Alt    Tab    Enter    Left   Down   Right  PgDn   BOOT*
+ (hold)  Win   Ctrl   Alt    Tab    Enter    Left   Down   Right OpenFld BOOT*
 
                          A      O      #      E      U
-                        Cut   Space  BOOT*   Undo   Redo
+                        Cut   Ctrl+F BOOT*   Undo   Redo
 ```
 
 `*` BOOT = bootloader: hold MOD, then press `#` and `Z` together. `#` and `Z` do nothing on their own.
@@ -48,17 +48,17 @@ Keys with no job on this layer send nothing, so no steno stroke can fire while M
 | Left `K` | Ctrl |
 | Left `W` | Alt |
 | Left `R` | Tab |
-| Top `*` | Backspace |
+| Top `*` | Backspace (with Shift held: Shift+Delete) |
 | Bottom `*` | Enter |
 | Right `F` | Ctrl+A |
 | Right `P` | Up |
 | Right `L` | Ctrl+S (save) |
-| Right `T` | Page Up |
-| Right `D` | Delete |
+| Right `T` | Ctrl+J (VS Code: open/close terminal) |
+| Right `D` | Macro `VS_PREVIEW`: Ctrl+K, then V without Ctrl (VS Code: Markdown preview) |
 | Right `R` `B` `G` | Left, Down, Right |
-| Right `S` (second row) | Page Down |
+| Right `S` (second row) | Macro `VS_OPEN`: Ctrl+K then Ctrl+O (VS Code: Open Folder) |
 | Thumb `A` | Ctrl+X (cut) |
-| Thumb `O` | Space |
+| Thumb `O` | Ctrl+F (find) |
 | Thumb `E` | Ctrl+Z (undo) |
 | Thumb `U` | Ctrl+Y (redo) |
 | `#` + `Z` | Bootloader (with MOD held) |
