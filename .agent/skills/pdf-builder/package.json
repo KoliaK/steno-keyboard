@@ -1,0 +1,31 @@
+{
+  "name": "pdf-builder",
+  "version": "1.1.0",
+  "description": "Builds a single styled PDF with headless Chrome: from a markdown file (bundled parser, no dependencies) or, in report mode, from a JSON spec of points to verify with red-outlined screenshots.",
+  "bin": {
+    "pdf-builder": "./build-pdf.js"
+  },
+  "main": "build-pdf.js",
+  "files": [
+    "build-pdf.js",
+    "report-mode.js",
+    "capture-shots.js",
+    "report-helpers.py",
+    "reference/chrome-outline-helpers.js",
+    "examples/example.report.json",
+    "README.md",
+    "SKILL.md"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "markdown",
+    "pdf",
+    "cli",
+    "headless-chrome",
+    "report"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}

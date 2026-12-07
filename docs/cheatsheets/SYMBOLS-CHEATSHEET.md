@@ -32,7 +32,7 @@ Forward slash: `SKWH-RP`. Lapwing also has `OEU`, which types `/` attached on bo
 | no `A`, no `O` | symbol attached to both neighbours, no spaces (right for code) |
 | `A` | adds a space on the left |
 | `O` | adds a space on the right |
-| `AO` | spaces on both sides, e.g. `SKWHAO-PB` types ` | ` |
+| `AO` | spaces on both sides, e.g. `SKWHAO-PB` types ` \| ` |
 | `*` | capitalises the next word |
 | `E`, `U`, `EU` | picks the 2nd, 3rd or 4th symbol of the row in the table below |
 | `S` | repeat once more (2 in total) |

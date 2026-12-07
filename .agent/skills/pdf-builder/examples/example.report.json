@@ -1,0 +1,72 @@
+{
+  "title": "Docs review: points to verify",
+  "lang": "en",
+  "screenshotDate": "1 January 2026",
+  "imageDir": "shots",
+  "forbid": ["pdf", "export"],
+  "sections": {
+    "A": "A. Contradictions",
+    "B": "B. Gaps and defects (not contradictions)"
+  },
+  "tags": { "Contradiction (minor)": "red" },
+  "points": [
+    {
+      "section": "A",
+      "tag": "Contradiction",
+      "title": "Refund window",
+      "issue": "The API Reference says refunds are allowed for 30 days. The Refund policy article says 60 days.",
+      "sources": [
+        {
+          "name": "API Reference",
+          "url": "https://docs.example.com/api/refunds",
+          "small": "`POST /refunds`",
+          "says": "Refunds are allowed for **30 days** after the payment."
+        },
+        {
+          "name": "Refund policy",
+          "url": "https://docs.example.com/articles/refund-policy",
+          "says": "Refunds are allowed for 60 days."
+        },
+        { "name": "Same page, FAQ section", "says": "Repeats the 60 days." }
+      ],
+      "figures": [
+        {
+          "source": "API Reference",
+          "image": "api-refunds.png",
+          "crop": [0, 0, 900, 300],
+          "outlined": "the sentence that gives the 30-day window."
+        },
+        {
+          "source": "Refund policy",
+          "image": "refund-policy.png",
+          "outlined": "the sentence that gives the 60-day window."
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "tag": "Gap",
+      "title": "Webhook retries are not documented",
+      "flow": true,
+      "issue": "The Webhooks guide mentions retries but no page says how many or how often.",
+      "sources": [
+        {
+          "name": "Webhooks guide",
+          "url": "https://docs.example.com/guides/webhooks",
+          "says": "Mentions retries. Gives no count or interval.",
+          "span": 2
+        },
+        { "name": "Event reference", "url": "https://docs.example.com/api/events" }
+      ],
+      "figures": [
+        {
+          "label": "2.1",
+          "name": "Webhooks guide",
+          "url": "https://docs.example.com/guides/webhooks#retries",
+          "image": "webhooks.png",
+          "outlined": "the retries sentence."
+        }
+      ]
+    }
+  ]
+}
